@@ -7591,5 +7591,54 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50668024",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "preflight-cli",
+    "name": "Preflight CLI",
+    "category": "coding-development",
+    "tagline": "a localscanner for AI coding agent skills",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://deepwissen.com/articles/why-i-built-preflight",
+    "description": "Preflight CLI is a newly discovered AI product for coding development. a localscanner for AI coding agent skills.",
+    "tags": [
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-11-29",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50682134",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "mquan",
+    "name": "Mquan",
+    "category": "coding-development",
+    "tagline": "I had a lot of fun working on the Netflix Prize 20 years ago but didn't come anywhere close. For the past two months, I got Claude and Codex working on it together. I initially tho",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://mquan.github.io/netflix_challenge",
+    "description": "I had a lot of fun working on the Netflix Prize 20 years ago but didn't come anywhere close. For the past two months, I got Claude and Codex working on it together. I initially thought surely with all the advancement in AI, this would be solved within a week with my $20 ChatGPT plan. It turned out to be more difficult and my Codex kept getting rate limited. I had to upgrade to max and eventually added Claude to the m",
+    "tags": [
+      "Developer",
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-11-29",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50678533",
+    "reviewStatus": "auto-discovered"
   }
 ]

@@ -2872,3 +2872,26 @@
 {"timestamp": "2026-11-28T12:57:40.032873+00:00", "event": "candidate_rejected", "name": "Kaju", "reason": "duplicate"}
 {"timestamp": "2026-11-28T12:57:40.049847+00:00", "event": "tool_staged_for_review", "slug": "beardstylesformen", "category": "design-ux", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-11-28T12:57:40.049911+00:00", "event": "tool_staged_for_review", "slug": "bobebot", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-11-29T13:21:28.785380+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 22}
+{"timestamp": "2026-11-29T13:21:28.787704+00:00", "event": "candidate_rejected", "name": "RIL", "reason": "low_confidence"}
+{"timestamp": "2026-11-29T13:21:28.787857+00:00", "event": "candidate_rejected", "name": "Calyban", "reason": "low_confidence"}
+{"timestamp": "2026-11-29T13:21:28.787951+00:00", "event": "candidate_rejected", "name": "Compunity", "reason": "low_confidence"}
+{"timestamp": "2026-11-29T13:21:28.788286+00:00", "event": "candidate_rejected", "name": "Floxolab", "reason": "article_not_product"}
+{"timestamp": "2026-11-29T13:21:28.788420+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-11-29T13:21:28.788615+00:00", "event": "candidate_rejected", "name": "Geo", "reason": "generic_fallback_description"}
+{"timestamp": "2026-11-29T13:21:28.788719+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-11-29T13:21:28.788797+00:00", "event": "candidate_rejected", "name": "Folio", "reason": "low_confidence"}
+{"timestamp": "2026-11-29T13:21:28.788887+00:00", "event": "candidate_rejected", "name": "Agentic Signal", "reason": "low_confidence"}
+{"timestamp": "2026-11-29T13:21:28.788988+00:00", "event": "candidate_rejected", "name": "Turbotap", "reason": "low_confidence"}
+{"timestamp": "2026-11-29T13:21:28.789092+00:00", "event": "candidate_rejected", "name": "Voicehook", "reason": "low_confidence"}
+{"timestamp": "2026-11-29T13:21:28.789178+00:00", "event": "candidate_rejected", "name": "Fleetlayer", "reason": "low_confidence"}
+{"timestamp": "2026-11-29T13:21:28.789253+00:00", "event": "candidate_rejected", "name": "Atlas Compiler", "reason": "low_confidence"}
+{"timestamp": "2026-11-29T13:21:28.789325+00:00", "event": "candidate_rejected", "name": "Beardstylesformen", "reason": "duplicate"}
+{"timestamp": "2026-11-29T13:21:28.789401+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-11-29T13:21:28.789489+00:00", "event": "candidate_rejected", "name": "Usecodela", "reason": "low_confidence"}
+{"timestamp": "2026-11-29T13:21:28.789562+00:00", "event": "candidate_rejected", "name": "Machine-load", "reason": "duplicate"}
+{"timestamp": "2026-11-29T13:21:28.789631+00:00", "event": "candidate_rejected", "name": "Flowmaps", "reason": "low_confidence"}
+{"timestamp": "2026-11-29T13:21:28.789715+00:00", "event": "candidate_rejected", "name": "GPT Plays Civilization", "reason": "low_confidence"}
+{"timestamp": "2026-11-29T13:21:28.789799+00:00", "event": "candidate_rejected", "name": "Bobebot", "reason": "duplicate"}
+{"timestamp": "2026-11-29T13:21:28.796235+00:00", "event": "tool_staged_for_review", "slug": "preflight-cli", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-11-29T13:21:28.796285+00:00", "event": "tool_staged_for_review", "slug": "mquan", "category": "coding-development", "source": "Hacker News — Show HN AI"}
