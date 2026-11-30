@@ -2895,3 +2895,32 @@
 {"timestamp": "2026-11-29T13:21:28.789799+00:00", "event": "candidate_rejected", "name": "Bobebot", "reason": "duplicate"}
 {"timestamp": "2026-11-29T13:21:28.796235+00:00", "event": "tool_staged_for_review", "slug": "preflight-cli", "category": "coding-development", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-11-29T13:21:28.796285+00:00", "event": "tool_staged_for_review", "slug": "mquan", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-11-30T15:23:48.872971+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 28}
+{"timestamp": "2026-11-30T15:23:48.875536+00:00", "event": "candidate_rejected", "name": "PocketRL", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.875677+00:00", "event": "candidate_rejected", "name": "Non Ai Hacker News", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.875805+00:00", "event": "candidate_rejected", "name": "Synthetic", "reason": "generic_fallback_description"}
+{"timestamp": "2026-11-30T15:23:48.875911+00:00", "event": "candidate_rejected", "name": "Hexfolk", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.876048+00:00", "event": "candidate_rejected", "name": "WiFi-optimizer", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.876156+00:00", "event": "candidate_rejected", "name": "Snibl", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.876254+00:00", "event": "candidate_rejected", "name": "Books", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.876352+00:00", "event": "candidate_rejected", "name": "Bunshin", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.876447+00:00", "event": "candidate_rejected", "name": "FinShield", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.876542+00:00", "event": "candidate_rejected", "name": "Chromewebstore", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.876707+00:00", "event": "candidate_rejected", "name": "MinGent", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.876805+00:00", "event": "candidate_rejected", "name": "Sibuna", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.876904+00:00", "event": "candidate_rejected", "name": "InkFolio", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.877017+00:00", "event": "candidate_rejected", "name": "TripPacket", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.877175+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.877278+00:00", "event": "candidate_rejected", "name": "OpenTimeline", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.877383+00:00", "event": "candidate_rejected", "name": "TradeGate", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.877478+00:00", "event": "candidate_rejected", "name": "Arachnode Gateway", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.877565+00:00", "event": "candidate_rejected", "name": "Bunshin", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.877658+00:00", "event": "candidate_rejected", "name": "RIL", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.877775+00:00", "event": "candidate_rejected", "name": "Calyban", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.877866+00:00", "event": "candidate_rejected", "name": "Compunity", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.877970+00:00", "event": "candidate_rejected", "name": "Preflight CLI", "reason": "duplicate"}
+{"timestamp": "2026-11-30T15:23:48.878073+00:00", "event": "candidate_rejected", "name": "Floxolab", "reason": "article_not_product"}
+{"timestamp": "2026-11-30T15:23:48.878179+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-11-30T15:23:48.884422+00:00", "event": "tool_staged_for_review", "slug": "toots", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-11-30T15:23:48.884479+00:00", "event": "tool_staged_for_review", "slug": "gistsmith", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-11-30T15:23:48.884519+00:00", "event": "tool_staged_for_review", "slug": "hampora-ai", "category": "marketing-sales", "source": "Hacker News — Show HN AI"}

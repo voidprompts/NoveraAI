@@ -7640,5 +7640,82 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50678533",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "toots",
+    "name": "Toots",
+    "category": "coding-development",
+    "tagline": "Shine is a fixed-point MP3 encoder for devices without a floating-point unit. Version 4.0 adds a psychoacoustic model, still in fixed point, with no libm. It was built with an AI c",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://toots.github.io/shine",
+    "description": "Shine is a fixed-point MP3 encoder for devices without a floating-point unit. Version 4.0 adds a psychoacoustic model, still in fixed point, with no libm. It was built with an AI coding assistant in three separate passes. First, a description of how an existing psychoacoustic model behaves. Then, from that description alone, a normative spec (doc/psy in the repo). Finally, an implementation written from the spec alon",
+    "tags": [
+      "Developer",
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-11-30",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50700921",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "gistsmith",
+    "name": "Gistsmith",
+    "category": "productivity-automation",
+    "tagline": "AI meeting notes for Mac and iPhone, no bot joins",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://gistsmith.com",
+    "description": "Gistsmith is a newly discovered AI product for productivity automation. AI meeting notes for Mac and iPhone, no bot joins.",
+    "tags": [
+      "Automation",
+      "Productivity",
+      "Productivity Automation"
+    ],
+    "features": [
+      "Reduce repetitive manual work",
+      "Connect tasks into clear workflows",
+      "Organize information and priorities",
+      "Save time across everyday operations"
+    ],
+    "discoveredAt": "2026-11-30",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50696878",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "hampora-ai",
+    "name": "Hampora AI",
+    "category": "marketing-sales",
+    "tagline": "Autonomous AI Marketing Platform (Rish AI Labs)",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://hamporaai.com",
+    "description": "Hampora AI is a newly discovered AI product for marketing sales. Autonomous AI Marketing Platform (Rish AI Labs).",
+    "tags": [
+      "Marketing",
+      "Sales",
+      "Marketing Sales"
+    ],
+    "features": [
+      "Create campaign-ready material",
+      "Support prospect and customer research",
+      "Personalize outreach at scale",
+      "Improve repeatable growth workflows"
+    ],
+    "discoveredAt": "2026-11-30",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50692156",
+    "reviewStatus": "auto-discovered"
   }
 ]
