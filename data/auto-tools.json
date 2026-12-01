@@ -7717,5 +7717,80 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50692156",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "howdunnit",
+    "name": "Howdunnit",
+    "category": "coding-development",
+    "tagline": "Live meeting answers from code, Git and Claude Code history",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://howdunnit.com",
+    "description": "When you build software at the speed of AI, you're bound to forget the exact details and why you decided to go a certain route for a certain feature. Happened a lot with me. But in technical discussions especially with your managers or clients, you're supposed to remember it all and explain every detail. Asking your coding agent at that time takes too long. This is why I built Howdunnit. You can connect it to a proje",
+    "tags": [
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-01",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50716948",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "call-santa",
+    "name": "Call Santa",
+    "category": "video-generation",
+    "tagline": "open-source real-time video calls with an AI Santa",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://callsantaclaus.app",
+    "description": "An open-source web app for real-time voice and video calls with an AI Santa. Source: https://github.com/zicojiao/call-santa-claus.",
+    "tags": [
+      "Video",
+      "Voice",
+      "Video Generation"
+    ],
+    "features": [
+      "Create video concepts with AI assistance",
+      "Speed up editing and production",
+      "Repurpose content for new formats",
+      "Build shareable visual stories"
+    ],
+    "discoveredAt": "2026-12-01",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50716163",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "coderot",
+    "name": "Coderot",
+    "category": "coding-development",
+    "tagline": "AI share and complexity over time for any GitHub repo",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://coderot.ai",
+    "description": "Coderot is a newly discovered AI product for coding development. AI share and complexity over time for any GitHub repo.",
+    "tags": [
+      "Developer",
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-01",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50715276",
+    "reviewStatus": "auto-discovered"
   }
 ]

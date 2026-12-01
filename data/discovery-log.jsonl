@@ -2924,3 +2924,34 @@
 {"timestamp": "2026-11-30T15:23:48.884422+00:00", "event": "tool_staged_for_review", "slug": "toots", "category": "coding-development", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-11-30T15:23:48.884479+00:00", "event": "tool_staged_for_review", "slug": "gistsmith", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-11-30T15:23:48.884519+00:00", "event": "tool_staged_for_review", "slug": "hampora-ai", "category": "marketing-sales", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-01T22:35:28.896946+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 30}
+{"timestamp": "2026-12-01T22:35:28.898959+00:00", "event": "candidate_rejected", "name": "Zarlent", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-01T22:35:28.899060+00:00", "event": "candidate_rejected", "name": "LLM-security-pipeline", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.899132+00:00", "event": "candidate_rejected", "name": "GitDB", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.899209+00:00", "event": "candidate_rejected", "name": "Pepper", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.899274+00:00", "event": "candidate_rejected", "name": "EnvsAI", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.899336+00:00", "event": "candidate_rejected", "name": "Sandprobe", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.899396+00:00", "event": "candidate_rejected", "name": "SideQuest", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.899465+00:00", "event": "candidate_rejected", "name": "Dial of Doom", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.899521+00:00", "event": "candidate_rejected", "name": "2shell", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.899579+00:00", "event": "candidate_rejected", "name": "Velorn", "reason": "duplicate"}
+{"timestamp": "2026-12-01T22:35:28.899645+00:00", "event": "candidate_rejected", "name": "The Math Fell", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.899705+00:00", "event": "candidate_rejected", "name": "Mference", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.899768+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.899902+00:00", "event": "candidate_rejected", "name": "Swb", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.899997+00:00", "event": "candidate_rejected", "name": "Youraitimelines", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.900107+00:00", "event": "candidate_rejected", "name": "Briefatto Board", "reason": "duplicate"}
+{"timestamp": "2026-12-01T22:35:28.900181+00:00", "event": "candidate_rejected", "name": "LLM Systems Manager", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.900252+00:00", "event": "candidate_rejected", "name": "Diffpact", "reason": "duplicate"}
+{"timestamp": "2026-12-01T22:35:28.900315+00:00", "event": "candidate_rejected", "name": "OpenLune", "reason": "duplicate"}
+{"timestamp": "2026-12-01T22:35:28.900373+00:00", "event": "candidate_rejected", "name": "Me Runtime", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.900450+00:00", "event": "candidate_rejected", "name": "Kumoss", "reason": "duplicate"}
+{"timestamp": "2026-12-01T22:35:28.900521+00:00", "event": "candidate_rejected", "name": "GoModel", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.900581+00:00", "event": "candidate_rejected", "name": "Aamt", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.900676+00:00", "event": "candidate_rejected", "name": "Aisandboxhunt", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.900735+00:00", "event": "candidate_rejected", "name": "Enkilabs", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.900791+00:00", "event": "candidate_rejected", "name": "PrivateByte MCP", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.900847+00:00", "event": "candidate_rejected", "name": "Apps", "reason": "low_confidence"}
+{"timestamp": "2026-12-01T22:35:28.906310+00:00", "event": "tool_staged_for_review", "slug": "howdunnit", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-01T22:35:28.906352+00:00", "event": "tool_staged_for_review", "slug": "call-santa", "category": "video-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-01T22:35:28.906380+00:00", "event": "tool_staged_for_review", "slug": "coderot", "category": "coding-development", "source": "Hacker News — Show HN AI"}
