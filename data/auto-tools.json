@@ -7792,5 +7792,157 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50715276",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "heyatom",
+    "name": "Heyatom",
+    "category": "coding-development",
+    "tagline": "I chained a bunch of tools together to turn Claude/Codex/Gemini, etc., into a voice AI assistant. Started by creating a dictation tool with open-source tools because who types? Add",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://heyatom.ai",
+    "description": "I chained a bunch of tools together to turn Claude/Codex/Gemini, etc., into a voice AI assistant. Started by creating a dictation tool with open-source tools because who types? Added voice because the amount of content the AI outputs is insane. Then came the AI assistant rabbit hole - Call it Jarvis, call it a Star Trek computer, sure. My major frustration with existing voice tools is that everyone around you needs t",
+    "tags": [
+      "Voice",
+      "Developer",
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-03",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50739595",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "codefloe",
+    "name": "Codefloe",
+    "category": "coding-development",
+    "tagline": "Under the heavy push to adopt generative A.I, I saw my colleagues using their personal Claude subscription to edit PowerPoint presentations. This is not an allowed tool in our comp",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://codefloe.com/yeikoff/pipiti",
+    "description": "Under the heavy push to adopt generative A.I, I saw my colleagues using their personal Claude subscription to edit PowerPoint presentations. This is not an allowed tool in our company and a clear risk: we use PowerPoint to write most documentation, including contracts and reports with confidential information. So in the spirit of good fun and internal A.I. policy compliance I now show you my project, which aims to al",
+    "tags": [
+      "Developer",
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-03",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50733633",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "timbre",
+    "name": "Timbre",
+    "category": "audio-music",
+    "tagline": "Make your AI agents sound like you",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://www.timbreai.net",
+    "description": "Timbre is a newly discovered AI product for audio music. Make your AI agents sound like you.",
+    "tags": [
+      "Music",
+      "Audio Music"
+    ],
+    "features": [
+      "Create or enhance spoken and musical audio",
+      "Work through a simple creative interface",
+      "Export audio for common workflows",
+      "Iterate on sound and voice ideas"
+    ],
+    "discoveredAt": "2026-12-03",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50730882",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "sound-like-me",
+    "name": "Sound Like Me",
+    "category": "audio-music",
+    "tagline": "learns your voice from how you edit AI drafts",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://soundlikeme.ai",
+    "description": "Sound Like Me is a newly discovered AI product for audio music. learns your voice from how you edit AI drafts.",
+    "tags": [
+      "Voice",
+      "Music",
+      "Audio Music"
+    ],
+    "features": [
+      "Create or enhance spoken and musical audio",
+      "Work through a simple creative interface",
+      "Export audio for common workflows",
+      "Iterate on sound and voice ideas"
+    ],
+    "discoveredAt": "2026-12-03",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50730361",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "orange-code-space",
+    "name": "Orange Code Space",
+    "category": "coding-development",
+    "tagline": "Learn Coding in a Real IDE with a Socratic AI Tutor",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://orangestudiocn.top/en/code-space",
+    "description": "Orange Code Space is a newly discovered AI product for coding development. Learn Coding in a Real IDE with a Socratic AI Tutor.",
+    "tags": [
+      "Developer",
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-03",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50728470",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "oystro",
+    "name": "Oystro",
+    "category": "coding-development",
+    "tagline": "ship AI-written code without reading every line",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://oystro.com",
+    "description": "Oystro is a newly discovered AI product for coding development. ship AI-written code without reading every line.",
+    "tags": [
+      "Developer",
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-03",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50727816",
+    "reviewStatus": "auto-discovered"
   }
 ]
