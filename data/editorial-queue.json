@@ -154,9 +154,9 @@
     "state": "deferred"
   },
   "bloby": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-04",
-    "nextReviewAt": "2026-12-04",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-04",
+    "nextReviewAt": "2027-01-03",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -259,9 +259,9 @@
     "state": "deferred"
   },
   "datastory": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-04",
-    "nextReviewAt": "2026-12-04",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-04",
+    "nextReviewAt": "2027-01-03",
     "reason": "ambiguous_category",
     "state": "deferred"
   },
@@ -579,9 +579,9 @@
     "state": "deferred"
   },
   "nadir": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-04",
-    "nextReviewAt": "2026-12-04",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-04",
+    "nextReviewAt": "2027-01-03",
     "reason": "official_pages_lack_product_evidence",
     "state": "deferred"
   },
@@ -593,9 +593,9 @@
     "state": "deferred"
   },
   "nixm": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-04",
-    "nextReviewAt": "2026-12-04",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-04",
+    "nextReviewAt": "2027-01-03",
     "reason": "ambiguous_category",
     "state": "deferred"
   },
@@ -712,9 +712,9 @@
     "state": "deferred"
   },
   "quiet": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-04",
-    "nextReviewAt": "2026-12-04",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-04",
+    "nextReviewAt": "2027-01-03",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
@@ -789,9 +789,9 @@
     "state": "deferred"
   },
   "spens": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-04",
-    "nextReviewAt": "2026-12-04",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-04",
+    "nextReviewAt": "2027-01-03",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -838,16 +838,16 @@
     "state": "deferred"
   },
   "taijora": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-04",
-    "nextReviewAt": "2026-12-04",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-04",
+    "nextReviewAt": "2027-01-03",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
   "taskrouter": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-04",
-    "nextReviewAt": "2026-12-04",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-04",
+    "nextReviewAt": "2027-01-03",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -859,9 +859,9 @@
     "state": "deferred"
   },
   "teacher-planner": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-04",
-    "nextReviewAt": "2026-12-04",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-04",
+    "nextReviewAt": "2027-01-03",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
@@ -880,9 +880,9 @@
     "state": "deferred"
   },
   "truescribe": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-04",
-    "nextReviewAt": "2026-12-04",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-04",
+    "nextReviewAt": "2027-01-03",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
@@ -901,9 +901,9 @@
     "state": "deferred"
   },
   "usageatlas": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-04",
-    "nextReviewAt": "2026-12-04",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-04",
+    "nextReviewAt": "2027-01-03",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -943,9 +943,9 @@
     "state": "deferred"
   },
   "vietnam-tender-intelligence": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-04",
-    "nextReviewAt": "2026-12-04",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-04",
+    "nextReviewAt": "2027-01-03",
     "reason": "product_name_not_verified",
     "state": "deferred"
   },
