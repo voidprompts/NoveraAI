@@ -7944,5 +7944,80 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50727816",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "carbonswarm",
+    "name": "CarbonSwarm",
+    "category": "productivity-automation",
+    "tagline": "AI agents claim and check carbon-capture accounting tasks",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://carbonswarm.dakota-lock.chatgpt.site",
+    "description": "CarbonSwarm is a newly discovered AI product for productivity automation. AI agents claim and check carbon-capture accounting tasks.",
+    "tags": [
+      "Automation",
+      "Productivity",
+      "Productivity Automation"
+    ],
+    "features": [
+      "Reduce repetitive manual work",
+      "Connect tasks into clear workflows",
+      "Organize information and priorities",
+      "Save time across everyday operations"
+    ],
+    "discoveredAt": "2026-12-04",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50753764",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "lumio",
+    "name": "Lumio",
+    "category": "coding-development",
+    "tagline": "see what your AI coding agents are doing in the MacBook notch",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://lumiomac.com",
+    "description": "Lumio is a newly discovered AI product for coding development. see what your AI coding agents are doing in the MacBook notch.",
+    "tags": [
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-04",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50750336",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "ai-texture",
+    "name": "AI Texture",
+    "category": "image-generation",
+    "tagline": "Texture existing 3D models from text or images",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://aitexture.io",
+    "description": "AI Texture is a newly discovered AI product for image generation. Texture existing 3D models from text or images.",
+    "tags": [
+      "Images",
+      "Image Generation"
+    ],
+    "features": [
+      "Generate visual concepts from prompts",
+      "Explore style and composition options",
+      "Create reusable creative assets",
+      "Iterate on visual directions quickly"
+    ],
+    "discoveredAt": "2026-12-04",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50748630",
+    "reviewStatus": "auto-discovered"
   }
 ]

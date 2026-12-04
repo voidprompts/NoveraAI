@@ -2990,3 +2990,31 @@
 {"timestamp": "2026-12-03T03:46:42.377460+00:00", "event": "tool_staged_for_review", "slug": "sound-like-me", "category": "audio-music", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-03T03:46:42.377718+00:00", "event": "tool_staged_for_review", "slug": "orange-code-space", "category": "coding-development", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-03T03:46:42.377803+00:00", "event": "tool_staged_for_review", "slug": "oystro", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-04T05:11:33.337595+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 27}
+{"timestamp": "2026-12-04T05:11:33.339706+00:00", "event": "candidate_rejected", "name": "Linedesk", "reason": "low_confidence"}
+{"timestamp": "2026-12-04T05:11:33.339854+00:00", "event": "candidate_rejected", "name": "Mostlovedproduct", "reason": "low_confidence"}
+{"timestamp": "2026-12-04T05:11:33.340150+00:00", "event": "candidate_rejected", "name": "AI Map Harness", "reason": "low_confidence"}
+{"timestamp": "2026-12-04T05:11:33.340235+00:00", "event": "candidate_rejected", "name": "DNey Guard", "reason": "low_confidence"}
+{"timestamp": "2026-12-04T05:11:33.340334+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-04T05:11:33.340409+00:00", "event": "candidate_rejected", "name": "Zmb-audit", "reason": "duplicate"}
+{"timestamp": "2026-12-04T05:11:33.340479+00:00", "event": "candidate_rejected", "name": "OpenLune", "reason": "duplicate"}
+{"timestamp": "2026-12-04T05:11:33.340607+00:00", "event": "candidate_rejected", "name": "Provably", "reason": "low_confidence"}
+{"timestamp": "2026-12-04T05:11:33.340681+00:00", "event": "candidate_rejected", "name": "Chowder", "reason": "duplicate"}
+{"timestamp": "2026-12-04T05:11:33.340750+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-04T05:11:33.340829+00:00", "event": "candidate_rejected", "name": "Macotron", "reason": "low_confidence"}
+{"timestamp": "2026-12-04T05:11:33.340993+00:00", "event": "candidate_rejected", "name": "LLM-Sonify", "reason": "low_confidence"}
+{"timestamp": "2026-12-04T05:11:33.341068+00:00", "event": "candidate_rejected", "name": "Passcontrol", "reason": "low_confidence"}
+{"timestamp": "2026-12-04T05:11:33.341140+00:00", "event": "candidate_rejected", "name": "Cubicle", "reason": "low_confidence"}
+{"timestamp": "2026-12-04T05:11:33.341210+00:00", "event": "candidate_rejected", "name": "Sisoco One", "reason": "low_confidence"}
+{"timestamp": "2026-12-04T05:11:33.341278+00:00", "event": "candidate_rejected", "name": "Data", "reason": "low_confidence"}
+{"timestamp": "2026-12-04T05:11:33.341347+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-04T05:11:33.341415+00:00", "event": "candidate_rejected", "name": "Cheyx", "reason": "low_confidence"}
+{"timestamp": "2026-12-04T05:11:33.341487+00:00", "event": "candidate_rejected", "name": "AI Keyboard", "reason": "low_confidence"}
+{"timestamp": "2026-12-04T05:11:33.341563+00:00", "event": "candidate_rejected", "name": "Smart AI Keyboard", "reason": "low_confidence"}
+{"timestamp": "2026-12-04T05:11:33.341658+00:00", "event": "candidate_rejected", "name": "Youtube", "reason": "low_confidence"}
+{"timestamp": "2026-12-04T05:11:33.341732+00:00", "event": "candidate_rejected", "name": "EXTREMELY Autonomous Agents", "reason": "low_confidence"}
+{"timestamp": "2026-12-04T05:11:33.341799+00:00", "event": "candidate_rejected", "name": "Cactorial", "reason": "low_confidence"}
+{"timestamp": "2026-12-04T05:11:33.341896+00:00", "event": "candidate_rejected", "name": "NexusTools", "reason": "low_confidence"}
+{"timestamp": "2026-12-04T05:11:33.347643+00:00", "event": "tool_staged_for_review", "slug": "carbonswarm", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-04T05:11:33.347687+00:00", "event": "tool_staged_for_review", "slug": "lumio", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-04T05:11:33.347713+00:00", "event": "tool_staged_for_review", "slug": "ai-texture", "category": "image-generation", "source": "Hacker News — Show HN AI"}
