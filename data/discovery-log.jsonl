@@ -3018,3 +3018,32 @@
 {"timestamp": "2026-12-04T05:11:33.347643+00:00", "event": "tool_staged_for_review", "slug": "carbonswarm", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-04T05:11:33.347687+00:00", "event": "tool_staged_for_review", "slug": "lumio", "category": "coding-development", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-04T05:11:33.347713+00:00", "event": "tool_staged_for_review", "slug": "ai-texture", "category": "image-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-05T13:18:13.823824+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 28}
+{"timestamp": "2026-12-05T13:18:13.825978+00:00", "event": "candidate_rejected", "name": "Roundtable-agent", "reason": "duplicate"}
+{"timestamp": "2026-12-05T13:18:13.826072+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-05T13:18:13.826156+00:00", "event": "candidate_rejected", "name": "Uikits.tech", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.826225+00:00", "event": "candidate_rejected", "name": "Pulse", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.826289+00:00", "event": "candidate_rejected", "name": "Dani", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.826350+00:00", "event": "candidate_rejected", "name": "Ferrow", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.826411+00:00", "event": "candidate_rejected", "name": "Claude Wrapped 2026", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.826471+00:00", "event": "candidate_rejected", "name": "Free AI Stock Screener", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.826543+00:00", "event": "candidate_rejected", "name": "ArsGuard", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.826604+00:00", "event": "candidate_rejected", "name": "Attic", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.826672+00:00", "event": "candidate_rejected", "name": "Offlaneai", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.826729+00:00", "event": "candidate_rejected", "name": "Infotheorylab", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.826837+00:00", "event": "candidate_rejected", "name": "Kyper", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.826912+00:00", "event": "candidate_rejected", "name": "AI News Daily", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.827023+00:00", "event": "candidate_rejected", "name": "YourAITimelines", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.827082+00:00", "event": "candidate_rejected", "name": "Summagraph", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.827138+00:00", "event": "candidate_rejected", "name": "BCL v3.5", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.827192+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.827258+00:00", "event": "candidate_rejected", "name": "Everglow", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.827315+00:00", "event": "candidate_rejected", "name": "Turaen", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-05T13:18:13.827370+00:00", "event": "candidate_rejected", "name": "Hype or slop", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.827423+00:00", "event": "candidate_rejected", "name": "Plugvet", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.827477+00:00", "event": "candidate_rejected", "name": "Padar.ai", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.827553+00:00", "event": "candidate_rejected", "name": "Oh-My-CPA", "reason": "duplicate"}
+{"timestamp": "2026-12-05T13:18:13.827640+00:00", "event": "candidate_rejected", "name": "Inferencejungle", "reason": "low_confidence"}
+{"timestamp": "2026-12-05T13:18:13.843104+00:00", "event": "tool_staged_for_review", "slug": "lookpose-ai", "category": "image-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-05T13:18:13.843151+00:00", "event": "tool_staged_for_review", "slug": "endwork", "category": "video-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-05T13:18:13.843180+00:00", "event": "tool_staged_for_review", "slug": "qed-codex", "category": "coding-development", "source": "Hacker News — Show HN AI"}

@@ -8019,5 +8019,80 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50748630",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "lookpose-ai",
+    "name": "LookPose AI",
+    "category": "image-generation",
+    "tagline": "Visual pose studio and Chrome side-panel virtual try-on",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://lookposeai.com",
+    "description": "LookPose AI is a newly discovered AI product for image generation. Visual pose studio and Chrome side-panel virtual try-on.",
+    "tags": [
+      "Images",
+      "Image Generation"
+    ],
+    "features": [
+      "Generate visual concepts from prompts",
+      "Explore style and composition options",
+      "Create reusable creative assets",
+      "Iterate on visual directions quickly"
+    ],
+    "discoveredAt": "2026-12-05",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50773087",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "endwork",
+    "name": "Endwork",
+    "category": "video-generation",
+    "tagline": "I've tried dense write-ups and YouTube videos, but in the end I felt a casual and real conversation between family members would just about make clear why I built this platform. I",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://endwork.ai/why",
+    "description": "I've tried dense write-ups and YouTube videos, but in the end I felt a casual and real conversation between family members would just about make clear why I built this platform. I desire to share more soon.",
+    "tags": [
+      "Video",
+      "Video Generation"
+    ],
+    "features": [
+      "Create video concepts with AI assistance",
+      "Speed up editing and production",
+      "Repurpose content for new formats",
+      "Build shareable visual stories"
+    ],
+    "discoveredAt": "2026-12-05",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50765408",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "qed-codex",
+    "name": "QED Codex",
+    "category": "coding-development",
+    "tagline": "index of human and AI informalizations of Lean proofs",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://qedcodex.org",
+    "description": "The idea is that we're going to be overwhelmed with AI generated Lean proofs that are difficult if not impossible for humans to understand. AI is good at formalizing, perhaps it's good at informalizing and we crowd source informalizaitons to help humans understand what the AI is generating. If you have spare tokens and would like to contribute: https://qedcodex.org/join.txt Feedback welcome, especially from anyone wi",
+    "tags": [
+      "Developer",
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-05",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50764042",
+    "reviewStatus": "auto-discovered"
   }
 ]
