@@ -8094,5 +8094,30 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50764042",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "rili",
+    "name": "Rili",
+    "category": "education-learning",
+    "tagline": "Practice speaking English by calling an AI tutor",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://yofluent.com",
+    "description": "Rili is a newly discovered AI product for education learning. Practice speaking English by calling an AI tutor.",
+    "tags": [
+      "Education",
+      "Education Learning"
+    ],
+    "features": [
+      "Create guided learning experiences",
+      "Personalize practice and explanations",
+      "Support educators and learners",
+      "Turn material into study activities"
+    ],
+    "discoveredAt": "2026-12-06",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50782857",
+    "reviewStatus": "auto-discovered"
   }
 ]
