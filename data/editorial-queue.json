@@ -21,9 +21,9 @@
     "state": "deferred"
   },
   "agentlytics": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-06",
-    "nextReviewAt": "2026-12-06",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-07",
+    "nextReviewAt": "2027-01-06",
     "reason": "product_name_not_verified",
     "state": "deferred"
   },
@@ -133,9 +133,9 @@
     "state": "deferred"
   },
   "bearbits": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-06",
-    "nextReviewAt": "2026-12-06",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-07",
+    "nextReviewAt": "2027-01-06",
     "reason": "insufficient_official_text",
     "state": "deferred"
   },
@@ -287,10 +287,10 @@
     "state": "deferred"
   },
   "designobo": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-06",
-    "nextReviewAt": "2026-12-06",
-    "reason": "fewer_than_three_product_specific_capabilities",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-07",
+    "nextReviewAt": "2027-01-06",
+    "reason": "insufficient_official_text",
     "state": "deferred"
   },
   "documemory": {
@@ -301,9 +301,9 @@
     "state": "deferred"
   },
   "echopod": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-06",
-    "nextReviewAt": "2026-12-06",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-07",
+    "nextReviewAt": "2027-01-06",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -614,9 +614,9 @@
     "state": "deferred"
   },
   "open-components": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-11",
-    "nextReviewAt": "2026-11-25",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-07",
+    "nextReviewAt": "2026-12-21",
     "reason": "official_pages_lack_product_evidence",
     "state": "deferred"
   },
@@ -677,9 +677,9 @@
     "state": "deferred"
   },
   "pi-pod": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-06",
-    "nextReviewAt": "2026-12-06",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-07",
+    "nextReviewAt": "2027-01-06",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -740,9 +740,9 @@
     "state": "deferred"
   },
   "revline": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-06",
-    "nextReviewAt": "2026-12-06",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-07",
+    "nextReviewAt": "2027-01-06",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -866,17 +866,17 @@
     "state": "deferred"
   },
   "telegram-ai-video-generator": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-06",
-    "nextReviewAt": "2026-12-06",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-07",
+    "nextReviewAt": "2027-01-06",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
   "thirds-ai": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-06",
-    "nextReviewAt": "2026-12-06",
-    "reason": "fewer_than_three_product_specific_capabilities",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-07",
+    "nextReviewAt": "2027-01-06",
+    "reason": "insufficient_official_text",
     "state": "deferred"
   },
   "truescribe": {
@@ -950,16 +950,16 @@
     "state": "deferred"
   },
   "viralreel": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-06",
-    "nextReviewAt": "2026-12-06",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-07",
+    "nextReviewAt": "2027-01-06",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
   "viralwiz": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-06",
-    "nextReviewAt": "2026-12-06",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-07",
+    "nextReviewAt": "2027-01-06",
     "reason": "ambiguous_category",
     "state": "deferred"
   },
@@ -999,9 +999,9 @@
     "state": "deferred"
   },
   "yokka": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-06",
-    "nextReviewAt": "2026-12-06",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-07",
+    "nextReviewAt": "2027-01-06",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   }
