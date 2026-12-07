@@ -3075,3 +3075,33 @@
 {"timestamp": "2026-12-06T13:27:43.861511+00:00", "event": "candidate_rejected", "name": "Kyper", "reason": "low_confidence"}
 {"timestamp": "2026-12-06T13:27:43.861556+00:00", "event": "candidate_rejected", "name": "AI News Daily", "reason": "low_confidence"}
 {"timestamp": "2026-12-06T13:27:43.866381+00:00", "event": "tool_staged_for_review", "slug": "rili", "category": "education-learning", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-07T15:16:29.066514+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 29}
+{"timestamp": "2026-12-07T15:16:29.068919+00:00", "event": "candidate_rejected", "name": "Upcairn", "reason": "low_confidence"}
+{"timestamp": "2026-12-07T15:16:29.069162+00:00", "event": "candidate_rejected", "name": "QA Superteam", "reason": "duplicate"}
+{"timestamp": "2026-12-07T15:16:29.069535+00:00", "event": "candidate_rejected", "name": "CO2", "reason": "low_confidence"}
+{"timestamp": "2026-12-07T15:16:29.069643+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-07T15:16:29.069748+00:00", "event": "candidate_rejected", "name": "Volang", "reason": "duplicate"}
+{"timestamp": "2026-12-07T15:16:29.069852+00:00", "event": "candidate_rejected", "name": "Double-Charge Bench", "reason": "low_confidence"}
+{"timestamp": "2026-12-07T15:16:29.069958+00:00", "event": "candidate_rejected", "name": "Opami", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-07T15:16:29.070117+00:00", "event": "candidate_rejected", "name": "Agent-keyring", "reason": "low_confidence"}
+{"timestamp": "2026-12-07T15:16:29.070240+00:00", "event": "candidate_rejected", "name": "SplitNest", "reason": "duplicate"}
+{"timestamp": "2026-12-07T15:16:29.070398+00:00", "event": "candidate_rejected", "name": "Elyro", "reason": "low_confidence"}
+{"timestamp": "2026-12-07T15:16:29.070500+00:00", "event": "candidate_rejected", "name": "MaaC", "reason": "duplicate"}
+{"timestamp": "2026-12-07T15:16:29.070597+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-07T15:16:29.070693+00:00", "event": "candidate_rejected", "name": "Derbaroser Eng", "reason": "low_confidence"}
+{"timestamp": "2026-12-07T15:16:29.070788+00:00", "event": "candidate_rejected", "name": "Useland", "reason": "low_confidence"}
+{"timestamp": "2026-12-07T15:16:29.070884+00:00", "event": "candidate_rejected", "name": "Trybotzero", "reason": "low_confidence"}
+{"timestamp": "2026-12-07T15:16:29.070996+00:00", "event": "candidate_rejected", "name": "Opsh", "reason": "low_confidence"}
+{"timestamp": "2026-12-07T15:16:29.071093+00:00", "event": "candidate_rejected", "name": "HimitsuObfuscator", "reason": "low_confidence"}
+{"timestamp": "2026-12-07T15:16:29.071223+00:00", "event": "candidate_rejected", "name": "Title", "reason": "duplicate"}
+{"timestamp": "2026-12-07T15:16:29.071408+00:00", "event": "candidate_rejected", "name": "Anonymath", "reason": "low_confidence"}
+{"timestamp": "2026-12-07T15:16:29.071508+00:00", "event": "candidate_rejected", "name": "Overload", "reason": "low_confidence"}
+{"timestamp": "2026-12-07T15:16:29.071681+00:00", "event": "candidate_rejected", "name": "Heyweb", "reason": "low_confidence"}
+{"timestamp": "2026-12-07T15:16:29.071780+00:00", "event": "candidate_rejected", "name": "Injectguard", "reason": "low_confidence"}
+{"timestamp": "2026-12-07T15:16:29.078698+00:00", "event": "tool_staged_for_review", "slug": "minividcut", "category": "video-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-07T15:16:29.078753+00:00", "event": "tool_staged_for_review", "slug": "cheyx", "category": "research-knowledge", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-07T15:16:29.078793+00:00", "event": "tool_staged_for_review", "slug": "plumes", "category": "text-writing", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-07T15:16:29.078853+00:00", "event": "tool_staged_for_review", "slug": "fylo-host", "category": "marketing-sales", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-07T15:16:29.078906+00:00", "event": "tool_staged_for_review", "slug": "hackthenews-app-v3", "category": "research-knowledge", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-07T15:16:29.078943+00:00", "event": "tool_staged_for_review", "slug": "kuber", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-07T15:16:29.078976+00:00", "event": "tool_staged_for_review", "slug": "maurice", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
