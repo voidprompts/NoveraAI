@@ -3105,3 +3105,38 @@
 {"timestamp": "2026-12-07T15:16:29.078906+00:00", "event": "tool_staged_for_review", "slug": "hackthenews-app-v3", "category": "research-knowledge", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-07T15:16:29.078943+00:00", "event": "tool_staged_for_review", "slug": "kuber", "category": "coding-development", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-07T15:16:29.078976+00:00", "event": "tool_staged_for_review", "slug": "maurice", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-08T15:28:35.461036+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 34}
+{"timestamp": "2026-12-08T15:28:35.463540+00:00", "event": "candidate_rejected", "name": "Clanker-mail", "reason": "duplicate"}
+{"timestamp": "2026-12-08T15:28:35.463673+00:00", "event": "candidate_rejected", "name": "Burn Check", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.463785+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-08T15:28:35.463889+00:00", "event": "candidate_rejected", "name": "Jiayuatlas", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.463991+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-08T15:28:35.464092+00:00", "event": "candidate_rejected", "name": "Slatebox", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.464191+00:00", "event": "candidate_rejected", "name": "Nexus", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.464311+00:00", "event": "candidate_rejected", "name": "Steledger", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.464511+00:00", "event": "candidate_rejected", "name": "Aisciencetracker", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-08T15:28:35.464631+00:00", "event": "candidate_rejected", "name": "Fata", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.464734+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-08T15:28:35.464918+00:00", "event": "candidate_rejected", "name": "Minimail", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.465083+00:00", "event": "candidate_rejected", "name": "StackX", "reason": "duplicate"}
+{"timestamp": "2026-12-08T15:28:35.465201+00:00", "event": "candidate_rejected", "name": "Dockerlings v1.0", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.465319+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.465417+00:00", "event": "candidate_rejected", "name": "Invntr", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.465516+00:00", "event": "candidate_rejected", "name": "AIGP", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.465621+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-08T15:28:35.465722+00:00", "event": "candidate_rejected", "name": "Hook and Cliff", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.465819+00:00", "event": "candidate_rejected", "name": "Ooz", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.465931+00:00", "event": "candidate_rejected", "name": "Mouthfle", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.466027+00:00", "event": "candidate_rejected", "name": "Kavanah", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.466138+00:00", "event": "candidate_rejected", "name": "Texo", "reason": "duplicate"}
+{"timestamp": "2026-12-08T15:28:35.466282+00:00", "event": "candidate_rejected", "name": "Agenticweb", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.466386+00:00", "event": "candidate_rejected", "name": "Aice-x", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.466484+00:00", "event": "candidate_rejected", "name": "Generalinformationtheory", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.466606+00:00", "event": "candidate_rejected", "name": "Kineviz", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.466704+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-08T15:28:35.466811+00:00", "event": "candidate_rejected", "name": "Multiplayer AI", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.466908+00:00", "event": "candidate_rejected", "name": "FirstThree", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.467003+00:00", "event": "candidate_rejected", "name": "RailSpec", "reason": "low_confidence"}
+{"timestamp": "2026-12-08T15:28:35.473945+00:00", "event": "tool_staged_for_review", "slug": "mind-forge-ai", "category": "video-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-08T15:28:35.473998+00:00", "event": "tool_staged_for_review", "slug": "clipping-ai", "category": "video-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-08T15:28:35.474038+00:00", "event": "tool_staged_for_review", "slug": "rudderwp", "category": "text-writing", "source": "Hacker News — Show HN AI"}

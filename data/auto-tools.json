@@ -8295,5 +8295,80 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50783739",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "mind-forge-ai",
+    "name": "Mind Forge AI",
+    "category": "video-generation",
+    "tagline": "No-Signup 5s AI Video on Cloudflare Workers and D1",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://mindforgeai.app/free-ai-video",
+    "description": "Mind Forge AI is a newly discovered AI product for video generation. No-Signup 5s AI Video on Cloudflare Workers and D1.",
+    "tags": [
+      "Video",
+      "Video Generation"
+    ],
+    "features": [
+      "Create video concepts with AI assistance",
+      "Speed up editing and production",
+      "Repurpose content for new formats",
+      "Build shareable visual stories"
+    ],
+    "discoveredAt": "2026-12-08",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50807541",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "clipping-ai",
+    "name": "Clipping AI",
+    "category": "video-generation",
+    "tagline": "Turn long videos into shorts without cutting mid-sentence",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://clipping-ai.com",
+    "description": "Clipping AI is a newly discovered AI product for video generation. Turn long videos into shorts without cutting mid-sentence.",
+    "tags": [
+      "Video",
+      "Video Generation"
+    ],
+    "features": [
+      "Create video concepts with AI assistance",
+      "Speed up editing and production",
+      "Repurpose content for new formats",
+      "Build shareable visual stories"
+    ],
+    "discoveredAt": "2026-12-08",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50806561",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "rudderwp",
+    "name": "RudderWP",
+    "category": "text-writing",
+    "tagline": "AI agents in wp-admin with Remote MCP and write approvals",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://rudderwp.com",
+    "description": "RudderWP is a newly discovered AI product for text writing. AI agents in wp-admin with Remote MCP and write approvals.",
+    "tags": [
+      "Writing",
+      "Text Writing"
+    ],
+    "features": [
+      "Create and refine written content",
+      "Summarize and restructure text",
+      "Adapt voice for different audiences",
+      "Move from prompt to draft quickly"
+    ],
+    "discoveredAt": "2026-12-08",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50797595",
+    "reviewStatus": "auto-discovered"
   }
 ]
