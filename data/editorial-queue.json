@@ -35,17 +35,17 @@
     "state": "deferred"
   },
   "ai-hub": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-11",
-    "nextReviewAt": "2026-11-25",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-09",
+    "nextReviewAt": "2026-12-23",
     "reason": "official_pages_lack_product_evidence",
     "state": "deferred"
   },
   "ai-interview-index": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-11",
-    "nextReviewAt": "2026-11-25",
-    "reason": "official_pages_lack_product_evidence",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-09",
+    "nextReviewAt": "2026-12-23",
+    "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
   "ai-prompt-chain-builder": {
@@ -84,9 +84,9 @@
     "state": "deferred"
   },
   "arcadium3d": {
-    "attempts": 2,
-    "lastReviewedAt": "2026-11-23",
-    "nextReviewAt": "2026-12-07",
+    "attempts": 3,
+    "lastReviewedAt": "2026-12-09",
+    "nextReviewAt": "2027-01-08",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -98,9 +98,9 @@
     "state": "deferred"
   },
   "atlas-runa": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-11",
-    "nextReviewAt": "2026-11-25",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-09",
+    "nextReviewAt": "2026-12-23",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
@@ -112,9 +112,9 @@
     "state": "deferred"
   },
   "autograph": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-11",
-    "nextReviewAt": "2026-11-25",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-09",
+    "nextReviewAt": "2026-12-23",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -168,10 +168,10 @@
     "state": "deferred"
   },
   "burning-bridges-ai": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-11",
-    "nextReviewAt": "2026-11-25",
-    "reason": "official_pages_lack_explicit_ai_evidence",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-09",
+    "nextReviewAt": "2026-12-23",
+    "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
   "busymail": {
@@ -266,9 +266,9 @@
     "state": "deferred"
   },
   "delegator": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-09",
-    "nextReviewAt": "2026-12-09",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-09",
+    "nextReviewAt": "2027-01-08",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -363,9 +363,9 @@
     "state": "approved"
   },
   "freeaiwiper": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-11",
-    "nextReviewAt": "2026-11-25",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-09",
+    "nextReviewAt": "2026-12-23",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
@@ -377,9 +377,9 @@
     "state": "deferred"
   },
   "frontierroles": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-11",
-    "nextReviewAt": "2026-11-25",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-09",
+    "nextReviewAt": "2026-12-23",
     "reason": "official_pages_lack_product_evidence",
     "state": "deferred"
   },
@@ -475,9 +475,9 @@
     "state": "deferred"
   },
   "jruva": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-11",
-    "nextReviewAt": "2026-11-25",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-09",
+    "nextReviewAt": "2026-12-23",
     "reason": "insufficient_official_text",
     "state": "deferred"
   },
@@ -531,9 +531,9 @@
     "state": "deferred"
   },
   "mana": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-11",
-    "nextReviewAt": "2026-11-25",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-09",
+    "nextReviewAt": "2026-12-23",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -656,9 +656,9 @@
     "state": "deferred"
   },
   "parsimony": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-11",
-    "nextReviewAt": "2026-11-25",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-09",
+    "nextReviewAt": "2026-12-23",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
