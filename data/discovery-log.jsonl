@@ -3140,3 +3140,32 @@
 {"timestamp": "2026-12-08T15:28:35.473945+00:00", "event": "tool_staged_for_review", "slug": "mind-forge-ai", "category": "video-generation", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-08T15:28:35.473998+00:00", "event": "tool_staged_for_review", "slug": "clipping-ai", "category": "video-generation", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-08T15:28:35.474038+00:00", "event": "tool_staged_for_review", "slug": "rudderwp", "category": "text-writing", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-09T17:54:05.166848+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 28}
+{"timestamp": "2026-12-09T17:54:05.169053+00:00", "event": "candidate_rejected", "name": "Mogmux", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-09T17:54:05.169173+00:00", "event": "candidate_rejected", "name": "Nocodefunctions", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-09T17:54:05.169293+00:00", "event": "candidate_rejected", "name": "TechGenerous", "reason": "low_confidence"}
+{"timestamp": "2026-12-09T17:54:05.169360+00:00", "event": "candidate_rejected", "name": "Taiji OS", "reason": "low_confidence"}
+{"timestamp": "2026-12-09T17:54:05.169423+00:00", "event": "candidate_rejected", "name": "Tensix", "reason": "low_confidence"}
+{"timestamp": "2026-12-09T17:54:05.169483+00:00", "event": "candidate_rejected", "name": "Partite Mesh", "reason": "low_confidence"}
+{"timestamp": "2026-12-09T17:54:05.169542+00:00", "event": "candidate_rejected", "name": "Ormem", "reason": "low_confidence"}
+{"timestamp": "2026-12-09T17:54:05.169614+00:00", "event": "candidate_rejected", "name": "AegisVault", "reason": "low_confidence"}
+{"timestamp": "2026-12-09T17:54:05.169727+00:00", "event": "candidate_rejected", "name": "Helprange", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-09T17:54:05.169790+00:00", "event": "candidate_rejected", "name": "AGENTCode IDE", "reason": "duplicate"}
+{"timestamp": "2026-12-09T17:54:05.169853+00:00", "event": "candidate_rejected", "name": "Askfirefighter", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-09T17:54:05.169910+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-09T17:54:05.169979+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-09T17:54:05.170088+00:00", "event": "candidate_rejected", "name": "Antwork", "reason": "low_confidence"}
+{"timestamp": "2026-12-09T17:54:05.170157+00:00", "event": "candidate_rejected", "name": "Continuance", "reason": "low_confidence"}
+{"timestamp": "2026-12-09T17:54:05.170218+00:00", "event": "candidate_rejected", "name": "Ghost Buster", "reason": "low_confidence"}
+{"timestamp": "2026-12-09T17:54:05.170274+00:00", "event": "candidate_rejected", "name": "Viberpsychosis", "reason": "low_confidence"}
+{"timestamp": "2026-12-09T17:54:05.170330+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-09T17:54:05.170388+00:00", "event": "candidate_rejected", "name": "Indexcyborg", "reason": "low_confidence"}
+{"timestamp": "2026-12-09T17:54:05.170484+00:00", "event": "candidate_rejected", "name": "Ardea", "reason": "low_confidence"}
+{"timestamp": "2026-12-09T17:54:05.170544+00:00", "event": "candidate_rejected", "name": "Rankpup", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-09T17:54:05.170611+00:00", "event": "candidate_rejected", "name": "ponytail-sec", "reason": "duplicate"}
+{"timestamp": "2026-12-09T17:54:05.170743+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-09T17:54:05.214915+00:00", "event": "tool_staged_for_review", "slug": "trendrepo", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-09T17:54:05.215025+00:00", "event": "tool_staged_for_review", "slug": "design-tattoo-stencil", "category": "design-ux", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-09T17:54:05.215068+00:00", "event": "tool_staged_for_review", "slug": "onbox", "category": "customer-support", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-09T17:54:05.215095+00:00", "event": "tool_staged_for_review", "slug": "agentpulse", "category": "data-analytics", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-09T17:54:05.215118+00:00", "event": "tool_staged_for_review", "slug": "comemor", "category": "coding-development", "source": "Hacker News — Show HN AI"}

@@ -8370,5 +8370,129 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50797595",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "trendrepo",
+    "name": "TrendRepo",
+    "category": "coding-development",
+    "tagline": "Track real-time GitHub repo velocity and AI agent skills",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://trendrepo.web.app",
+    "description": "TrendRepo is a newly discovered AI product for coding development. Track real-time GitHub repo velocity and AI agent skills.",
+    "tags": [
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-09",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50825392",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "design-tattoo-stencil",
+    "name": "Design Tattoo Stencil",
+    "category": "design-ux",
+    "tagline": "Free AI Stencil Maker and Tiled Print",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://designtattoostencil.com",
+    "description": "Design a tattoo stencil from any photo or text prompt in seconds. Mirror, preview in Spirit purple, scale in cm or inches, and print 1:1 tiled pages free.",
+    "tags": [
+      "Design",
+      "Design UX"
+    ],
+    "features": [
+      "Generate and refine interface ideas",
+      "Explore multiple design directions",
+      "Create editable product concepts",
+      "Shorten early design workflows"
+    ],
+    "discoveredAt": "2026-12-09",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50823803",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "onbox",
+    "name": "Onbox",
+    "category": "customer-support",
+    "tagline": "Hi HN, I'm Antonio, one of the founders. In August, we created a small side project called Bingers ( https://bingers.app ). That project grew pretty quickly and now has 200k WAU, s",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://www.onbox.ing/en",
+    "description": "Onbox is a newly discovered AI product for customer support. Hi HN, I'm Antonio, one of the founders. In August, we created a small side project called Bingers ( https://bingers.app ). That project grew pretty quickly and now has 200k WAU, sending ~50 customer support requests a d.",
+    "tags": [
+      "Customer support",
+      "Customer Support"
+    ],
+    "features": [
+      "Answer common customer questions",
+      "Assist human support workflows",
+      "Organize and route conversations",
+      "Improve service response time"
+    ],
+    "discoveredAt": "2026-12-09",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50821990",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "agentpulse",
+    "name": "AgentPulse",
+    "category": "data-analytics",
+    "tagline": "web analytics that tells people apart from AI agents",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://useagentpulse.com",
+    "description": "AgentPulse is a newly discovered AI product for data analytics. web analytics that tells people apart from AI agents.",
+    "tags": [
+      "Data",
+      "Data Analytics"
+    ],
+    "features": [
+      "Ask natural-language questions of data",
+      "Find patterns and useful signals",
+      "Create clear charts and summaries",
+      "Share insights with a wider team"
+    ],
+    "discoveredAt": "2026-12-09",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50819987",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "comemor",
+    "name": "Comemor",
+    "category": "coding-development",
+    "tagline": "We all know how much we now rely on AI coding agents such as Claude Code, Cursor, Codex, Antigravity, etc. But AI agents have limited context memory, and it is stored in a single s",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://comemor.tech",
+    "description": "We all know how much we now rely on AI coding agents such as Claude Code, Cursor, Codex, Antigravity, etc. But AI agents have limited context memory, and it is stored in a single session. Coding agents burn tokens and time re-reading logs, retrying commands and re-investigating the same build and dependency errors across sessions in the same repo or working directory. This is the reason I'm building CoMemor: Persiste",
+    "tags": [
+      "Developer",
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-09",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50818566",
+    "reviewStatus": "auto-discovered"
   }
 ]
