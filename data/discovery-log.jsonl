@@ -3169,3 +3169,35 @@
 {"timestamp": "2026-12-09T17:54:05.215068+00:00", "event": "tool_staged_for_review", "slug": "onbox", "category": "customer-support", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-09T17:54:05.215095+00:00", "event": "tool_staged_for_review", "slug": "agentpulse", "category": "data-analytics", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-09T17:54:05.215118+00:00", "event": "tool_staged_for_review", "slug": "comemor", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-10T19:39:29.977398+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 31}
+{"timestamp": "2026-12-10T19:39:29.979246+00:00", "event": "candidate_rejected", "name": "Merrai", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.979345+00:00", "event": "candidate_rejected", "name": "Anypush", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.979482+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-10T19:39:29.979678+00:00", "event": "candidate_rejected", "name": "EasyShell", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.979748+00:00", "event": "candidate_rejected", "name": "Halfdesk", "reason": "duplicate"}
+{"timestamp": "2026-12-10T19:39:29.979806+00:00", "event": "candidate_rejected", "name": "AI Perks Map", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.979858+00:00", "event": "candidate_rejected", "name": "Webrail", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.979907+00:00", "event": "candidate_rejected", "name": "Secmomo", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.979956+00:00", "event": "candidate_rejected", "name": "FairPR", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.980016+00:00", "event": "candidate_rejected", "name": "AI Slope", "reason": "duplicate"}
+{"timestamp": "2026-12-10T19:39:29.980077+00:00", "event": "candidate_rejected", "name": "The Dulling Index", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.980129+00:00", "event": "candidate_rejected", "name": "A7s", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.980220+00:00", "event": "candidate_rejected", "name": "Cactorial", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.980321+00:00", "event": "candidate_rejected", "name": "Maxtaylor", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.980374+00:00", "event": "candidate_rejected", "name": "Cmd_op", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.980424+00:00", "event": "candidate_rejected", "name": "Podyard", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.980472+00:00", "event": "candidate_rejected", "name": "FolioWiki", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.980521+00:00", "event": "candidate_rejected", "name": "Doppel AI", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.980570+00:00", "event": "candidate_rejected", "name": "Apps", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.980665+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.980721+00:00", "event": "candidate_rejected", "name": "Embarko", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.980771+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.980817+00:00", "event": "candidate_rejected", "name": "Nexaiz", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.980867+00:00", "event": "candidate_rejected", "name": "BoxCop", "reason": "duplicate"}
+{"timestamp": "2026-12-10T19:39:29.980961+00:00", "event": "candidate_rejected", "name": "Injectguard", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.981010+00:00", "event": "candidate_rejected", "name": "Shmem", "reason": "duplicate"}
+{"timestamp": "2026-12-10T19:39:29.981060+00:00", "event": "candidate_rejected", "name": "Dstack Factory", "reason": "low_confidence"}
+{"timestamp": "2026-12-10T19:39:29.986801+00:00", "event": "tool_staged_for_review", "slug": "pgstack", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-10T19:39:29.986841+00:00", "event": "tool_staged_for_review", "slug": "alesia", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-10T19:39:29.986859+00:00", "event": "tool_staged_for_review", "slug": "motion-sdk", "category": "video-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-10T19:39:29.986872+00:00", "event": "tool_staged_for_review", "slug": "vibestreak", "category": "coding-development", "source": "Hacker News — Show HN AI"}

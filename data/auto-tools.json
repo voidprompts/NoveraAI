@@ -8494,5 +8494,103 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50818566",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "pgstack",
+    "name": "PgStack",
+    "category": "coding-development",
+    "tagline": "Temporary Postgres access for AI coding agents",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://pgstack.io",
+    "description": "PgStack is a newly discovered AI product for coding development. Temporary Postgres access for AI coding agents.",
+    "tags": [
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-10",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50840113",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "alesia",
+    "name": "Alesia",
+    "category": "coding-development",
+    "tagline": "Local Rust AI firewall for coding agents and LLM traffic",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://getalesia.com/en",
+    "description": "Alesia is a newly discovered AI product for coding development. Local Rust AI firewall for coding agents and LLM traffic.",
+    "tags": [
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-10",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50838050",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "motion-sdk",
+    "name": "Motion SDK",
+    "category": "video-generation",
+    "tagline": "a 3D engine for AI agents, written in Rust",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://motionsdk.dev",
+    "description": "Motion SDK is a newly discovered AI product for video generation. a 3D engine for AI agents, written in Rust.",
+    "tags": [
+      "Video",
+      "Video Generation"
+    ],
+    "features": [
+      "Create video concepts with AI assistance",
+      "Speed up editing and production",
+      "Repurpose content for new formats",
+      "Build shareable visual stories"
+    ],
+    "discoveredAt": "2026-12-10",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50837433",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "vibestreak",
+    "name": "Vibestreak",
+    "category": "coding-development",
+    "tagline": "Spotify styled \"wrapped\" for your coding in Claude, Codex, Cursor, Copilot and Antigravity. Shareable as PDF (for LinkedIn), GIF (X) and PNGs (Instagram)",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://vibestreak.dev/wrapped",
+    "description": "Spotify styled \"wrapped\" for your coding in Claude, Codex, Cursor, Copilot and Antigravity. Shareable as PDF (for LinkedIn), GIF (X) and PNGs (Instagram).",
+    "tags": [
+      "Developer",
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-10",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50827737",
+    "reviewStatus": "auto-discovered"
   }
 ]
