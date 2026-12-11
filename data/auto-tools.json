@@ -8592,5 +8592,55 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50827737",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "versions-of-you",
+    "name": "Versions of You",
+    "category": "image-generation",
+    "tagline": "AI versions of you in 19 styles from one photo",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://versionsofyou.org",
+    "description": "Versions of You is a newly discovered AI product for image generation. AI versions of you in 19 styles from one photo.",
+    "tags": [
+      "Images",
+      "Image Generation"
+    ],
+    "features": [
+      "Generate visual concepts from prompts",
+      "Explore style and composition options",
+      "Create reusable creative assets",
+      "Iterate on visual directions quickly"
+    ],
+    "discoveredAt": "2026-12-11",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50847636",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "nexis-4",
+    "name": "Nexis-4",
+    "category": "audio-music",
+    "tagline": "A 100% AI K-pop group built on custom audio/vector engines",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://nexis4.rmaa.pk",
+    "description": "Nexis-4 is a newly discovered AI product for audio music. A 100% AI K-pop group built on custom audio/vector engines.",
+    "tags": [
+      "Music",
+      "Audio Music"
+    ],
+    "features": [
+      "Create or enhance spoken and musical audio",
+      "Work through a simple creative interface",
+      "Export audio for common workflows",
+      "Iterate on sound and voice ideas"
+    ],
+    "discoveredAt": "2026-12-11",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50845799",
+    "reviewStatus": "auto-discovered"
   }
 ]

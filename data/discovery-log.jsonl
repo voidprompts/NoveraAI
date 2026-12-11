@@ -3201,3 +3201,23 @@
 {"timestamp": "2026-12-10T19:39:29.986841+00:00", "event": "tool_staged_for_review", "slug": "alesia", "category": "coding-development", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-10T19:39:29.986859+00:00", "event": "tool_staged_for_review", "slug": "motion-sdk", "category": "video-generation", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-10T19:39:29.986872+00:00", "event": "tool_staged_for_review", "slug": "vibestreak", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-11T20:49:27.358535+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 19}
+{"timestamp": "2026-12-11T20:49:27.360272+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-11T20:49:27.360384+00:00", "event": "candidate_rejected", "name": "Epicenter", "reason": "low_confidence"}
+{"timestamp": "2026-12-11T20:49:27.360461+00:00", "event": "candidate_rejected", "name": "Sublock", "reason": "low_confidence"}
+{"timestamp": "2026-12-11T20:49:27.360528+00:00", "event": "candidate_rejected", "name": "Pandra", "reason": "low_confidence"}
+{"timestamp": "2026-12-11T20:49:27.360578+00:00", "event": "candidate_rejected", "name": "Memvault", "reason": "low_confidence"}
+{"timestamp": "2026-12-11T20:49:27.360622+00:00", "event": "candidate_rejected", "name": "SNARK", "reason": "low_confidence"}
+{"timestamp": "2026-12-11T20:49:27.360667+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-11T20:49:27.360716+00:00", "event": "candidate_rejected", "name": "Irtex", "reason": "low_confidence"}
+{"timestamp": "2026-12-11T20:49:27.360848+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-11T20:49:27.360995+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-11T20:49:27.361086+00:00", "event": "candidate_rejected", "name": "GravityBot", "reason": "low_confidence"}
+{"timestamp": "2026-12-11T20:49:27.361151+00:00", "event": "candidate_rejected", "name": "Bulx", "reason": "low_confidence"}
+{"timestamp": "2026-12-11T20:49:27.361205+00:00", "event": "candidate_rejected", "name": "Meets", "reason": "low_confidence"}
+{"timestamp": "2026-12-11T20:49:27.361256+00:00", "event": "candidate_rejected", "name": "Merrai", "reason": "low_confidence"}
+{"timestamp": "2026-12-11T20:49:27.361301+00:00", "event": "candidate_rejected", "name": "Anypush", "reason": "low_confidence"}
+{"timestamp": "2026-12-11T20:49:27.361346+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-11T20:49:27.361406+00:00", "event": "candidate_rejected", "name": "PgStack", "reason": "duplicate"}
+{"timestamp": "2026-12-11T20:49:27.366530+00:00", "event": "tool_staged_for_review", "slug": "versions-of-you", "category": "image-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-11T20:49:27.366573+00:00", "event": "tool_staged_for_review", "slug": "nexis-4", "category": "audio-music", "source": "Hacker News — Show HN AI"}
