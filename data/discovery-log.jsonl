@@ -3221,3 +3221,25 @@
 {"timestamp": "2026-12-11T20:49:27.361406+00:00", "event": "candidate_rejected", "name": "PgStack", "reason": "duplicate"}
 {"timestamp": "2026-12-11T20:49:27.366530+00:00", "event": "tool_staged_for_review", "slug": "versions-of-you", "category": "image-generation", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-11T20:49:27.366573+00:00", "event": "tool_staged_for_review", "slug": "nexis-4", "category": "audio-music", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-12T19:37:13.965145+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 21}
+{"timestamp": "2026-12-12T19:37:13.967294+00:00", "event": "candidate_rejected", "name": "Oracompanion", "reason": "low_confidence"}
+{"timestamp": "2026-12-12T19:37:13.967427+00:00", "event": "candidate_rejected", "name": "Zerogravity", "reason": "low_confidence"}
+{"timestamp": "2026-12-12T19:37:13.967507+00:00", "event": "candidate_rejected", "name": "Cribbinsb", "reason": "low_confidence"}
+{"timestamp": "2026-12-12T19:37:13.967583+00:00", "event": "candidate_rejected", "name": "Modelbias", "reason": "low_confidence"}
+{"timestamp": "2026-12-12T19:37:13.967762+00:00", "event": "candidate_rejected", "name": "Agent Instincts", "reason": "duplicate"}
+{"timestamp": "2026-12-12T19:37:13.967852+00:00", "event": "candidate_rejected", "name": "Modelbias", "reason": "low_confidence"}
+{"timestamp": "2026-12-12T19:37:13.967956+00:00", "event": "candidate_rejected", "name": "Ailabelclean", "reason": "low_confidence"}
+{"timestamp": "2026-12-12T19:37:13.968049+00:00", "event": "candidate_rejected", "name": "Agent-hardware", "reason": "low_confidence"}
+{"timestamp": "2026-12-12T19:37:13.968123+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-12T19:37:13.968195+00:00", "event": "candidate_rejected", "name": "Opsimath", "reason": "duplicate"}
+{"timestamp": "2026-12-12T19:37:13.968265+00:00", "event": "candidate_rejected", "name": "VisaFileCheck", "reason": "low_confidence"}
+{"timestamp": "2026-12-12T19:37:13.968332+00:00", "event": "candidate_rejected", "name": "XQc AI Academy", "reason": "low_confidence"}
+{"timestamp": "2026-12-12T19:37:13.968561+00:00", "event": "candidate_rejected", "name": "Twostrangers", "reason": "low_confidence"}
+{"timestamp": "2026-12-12T19:37:13.968651+00:00", "event": "candidate_rejected", "name": "AI Era", "reason": "low_confidence"}
+{"timestamp": "2026-12-12T19:37:13.968722+00:00", "event": "candidate_rejected", "name": "Plug", "reason": "low_confidence"}
+{"timestamp": "2026-12-12T19:37:13.968789+00:00", "event": "candidate_rejected", "name": "Nitroserp", "reason": "low_confidence"}
+{"timestamp": "2026-12-12T19:37:13.968867+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-12T19:37:13.969060+00:00", "event": "candidate_rejected", "name": "Epicenter", "reason": "low_confidence"}
+{"timestamp": "2026-12-12T19:37:13.969201+00:00", "event": "candidate_rejected", "name": "Sublock", "reason": "low_confidence"}
+{"timestamp": "2026-12-12T19:37:13.969275+00:00", "event": "candidate_rejected", "name": "Pandra", "reason": "low_confidence"}
+{"timestamp": "2026-12-12T19:37:13.974208+00:00", "event": "tool_staged_for_review", "slug": "free-check", "category": "research-knowledge", "source": "Hacker News — Show HN AI"}

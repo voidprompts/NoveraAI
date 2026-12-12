@@ -8642,5 +8642,30 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50845799",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "free-check",
+    "name": "Free check",
+    "category": "research-knowledge",
+    "tagline": "which AI shopping answers leave out your brand",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://recommendgap.com",
+    "description": "Free check is a newly discovered AI product for research knowledge. which AI shopping answers leave out your brand.",
+    "tags": [
+      "Research",
+      "Research Knowledge"
+    ],
+    "features": [
+      "Find and synthesize useful information",
+      "Explore questions through natural language",
+      "Organize research into clear outputs",
+      "Move from sources to understanding"
+    ],
+    "discoveredAt": "2026-12-12",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50862089",
+    "reviewStatus": "auto-discovered"
   }
 ]
