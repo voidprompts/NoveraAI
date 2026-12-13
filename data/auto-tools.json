@@ -8667,5 +8667,30 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50862089",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "wanmint",
+    "name": "WanMint",
+    "category": "video-generation",
+    "tagline": "plan 45s AI video shots and compare per-second API costs",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://wanmint.com",
+    "description": "WanMint is a newly discovered AI product for video generation. plan 45s AI video shots and compare per-second API costs.",
+    "tags": [
+      "Video",
+      "Video Generation"
+    ],
+    "features": [
+      "Create video concepts with AI assistance",
+      "Speed up editing and production",
+      "Repurpose content for new formats",
+      "Build shareable visual stories"
+    ],
+    "discoveredAt": "2026-12-13",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50873120",
+    "reviewStatus": "auto-discovered"
   }
 ]
