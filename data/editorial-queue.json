@@ -147,9 +147,9 @@
     "state": "deferred"
   },
   "bitty": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-16",
-    "nextReviewAt": "2026-11-30",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-14",
+    "nextReviewAt": "2026-12-28",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -224,9 +224,9 @@
     "state": "deferred"
   },
   "circleit": {
-    "attempts": 2,
-    "lastReviewedAt": "2026-11-30",
-    "nextReviewAt": "2026-12-14",
+    "attempts": 3,
+    "lastReviewedAt": "2026-12-14",
+    "nextReviewAt": "2027-01-13",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -238,9 +238,9 @@
     "state": "deferred"
   },
   "cr34te-it": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-16",
-    "nextReviewAt": "2026-11-30",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-14",
+    "nextReviewAt": "2026-12-28",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -294,9 +294,9 @@
     "state": "deferred"
   },
   "documemory": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-16",
-    "nextReviewAt": "2026-11-30",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-14",
+    "nextReviewAt": "2026-12-28",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -343,16 +343,16 @@
     "state": "deferred"
   },
   "flashpapers": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-16",
-    "nextReviewAt": "2026-11-30",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-14",
+    "nextReviewAt": "2026-12-28",
     "reason": "official_pages_lack_product_evidence",
     "state": "deferred"
   },
   "flying-car-ai": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-16",
-    "nextReviewAt": "2026-11-30",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-14",
+    "nextReviewAt": "2026-12-28",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
@@ -384,9 +384,9 @@
     "state": "deferred"
   },
   "genjutsu-ai": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-13",
-    "nextReviewAt": "2026-12-13",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-14",
+    "nextReviewAt": "2027-01-13",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
@@ -572,9 +572,9 @@
     "state": "approved"
   },
   "meetcap": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-16",
-    "nextReviewAt": "2026-11-30",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-14",
+    "nextReviewAt": "2026-12-28",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -747,9 +747,9 @@
     "state": "deferred"
   },
   "rstation": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-16",
-    "nextReviewAt": "2026-11-30",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-14",
+    "nextReviewAt": "2026-12-28",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -796,9 +796,9 @@
     "state": "deferred"
   },
   "sphinx": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-16",
-    "nextReviewAt": "2026-11-30",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-14",
+    "nextReviewAt": "2026-12-28",
     "reason": "official_pages_lack_product_evidence",
     "state": "deferred"
   },
@@ -817,9 +817,9 @@
     "state": "deferred"
   },
   "stream-reducer": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-16",
-    "nextReviewAt": "2026-11-30",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-14",
+    "nextReviewAt": "2026-12-28",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
@@ -831,9 +831,9 @@
     "state": "deferred"
   },
   "sys2txt": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-16",
-    "nextReviewAt": "2026-11-30",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-14",
+    "nextReviewAt": "2026-12-28",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
