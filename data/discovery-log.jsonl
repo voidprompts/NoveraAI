@@ -3268,3 +3268,27 @@
 {"timestamp": "2026-12-13T19:03:01.928133+00:00", "event": "candidate_rejected", "name": "Zerogravity", "reason": "low_confidence"}
 {"timestamp": "2026-12-13T19:03:01.928189+00:00", "event": "candidate_rejected", "name": "Cribbinsb", "reason": "low_confidence"}
 {"timestamp": "2026-12-13T19:03:01.933165+00:00", "event": "tool_staged_for_review", "slug": "wanmint", "category": "video-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-14T20:49:17.035854+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 23}
+{"timestamp": "2026-12-14T20:49:17.037907+00:00", "event": "candidate_rejected", "name": "Uplumo", "reason": "duplicate"}
+{"timestamp": "2026-12-14T20:49:17.038011+00:00", "event": "candidate_rejected", "name": "Agentfoil", "reason": "low_confidence"}
+{"timestamp": "2026-12-14T20:49:17.038116+00:00", "event": "candidate_rejected", "name": "Substrate", "reason": "low_confidence"}
+{"timestamp": "2026-12-14T20:49:17.038191+00:00", "event": "candidate_rejected", "name": "Trytilde", "reason": "low_confidence"}
+{"timestamp": "2026-12-14T20:49:17.038264+00:00", "event": "candidate_rejected", "name": "Rsim", "reason": "low_confidence"}
+{"timestamp": "2026-12-14T20:49:17.038345+00:00", "event": "candidate_rejected", "name": "IQ-Stream", "reason": "low_confidence"}
+{"timestamp": "2026-12-14T20:49:17.038422+00:00", "event": "candidate_rejected", "name": "Laws of AI Agents", "reason": "low_confidence"}
+{"timestamp": "2026-12-14T20:49:17.038486+00:00", "event": "candidate_rejected", "name": "Agent-cost-radar", "reason": "low_confidence"}
+{"timestamp": "2026-12-14T20:49:17.038702+00:00", "event": "candidate_rejected", "name": "Agent Capsule", "reason": "low_confidence"}
+{"timestamp": "2026-12-14T20:49:17.038770+00:00", "event": "candidate_rejected", "name": "Mico", "reason": "low_confidence"}
+{"timestamp": "2026-12-14T20:49:17.038869+00:00", "event": "candidate_rejected", "name": "WinPod", "reason": "low_confidence"}
+{"timestamp": "2026-12-14T20:49:17.038931+00:00", "event": "candidate_rejected", "name": "ChatFerret", "reason": "duplicate"}
+{"timestamp": "2026-12-14T20:49:17.038989+00:00", "event": "candidate_rejected", "name": "Belay", "reason": "low_confidence"}
+{"timestamp": "2026-12-14T20:49:17.039060+00:00", "event": "candidate_rejected", "name": "Getpharon", "reason": "low_confidence"}
+{"timestamp": "2026-12-14T20:49:17.039124+00:00", "event": "candidate_rejected", "name": "AI Talk Behind", "reason": "low_confidence"}
+{"timestamp": "2026-12-14T20:49:17.039220+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-14T20:49:17.039276+00:00", "event": "candidate_rejected", "name": "Aslo", "reason": "low_confidence"}
+{"timestamp": "2026-12-14T20:49:17.039358+00:00", "event": "candidate_rejected", "name": "Ai Slop Machine", "reason": "low_confidence"}
+{"timestamp": "2026-12-14T20:49:17.039417+00:00", "event": "candidate_rejected", "name": "Planckstar Agents", "reason": "low_confidence"}
+{"timestamp": "2026-12-14T20:49:17.045570+00:00", "event": "tool_staged_for_review", "slug": "devbeacon", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-14T20:49:17.045612+00:00", "event": "tool_staged_for_review", "slug": "nano-banana-3", "category": "image-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-14T20:49:17.045640+00:00", "event": "tool_staged_for_review", "slug": "writereplay", "category": "text-writing", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-14T20:49:17.045664+00:00", "event": "tool_staged_for_review", "slug": "jiviq", "category": "customer-support", "source": "Hacker News — Show HN AI"}

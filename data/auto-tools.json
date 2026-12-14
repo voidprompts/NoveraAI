@@ -8692,5 +8692,104 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50873120",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "devbeacon",
+    "name": "DevBeacon",
+    "category": "coding-development",
+    "tagline": "See which AI coding agents need you, from the Mac notch",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://www.mjanssen.nl/devbeacon",
+    "description": "DevBeacon is a newly discovered AI product for coding development. See which AI coding agents need you, from the Mac notch.",
+    "tags": [
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-14",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50891117",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "nano-banana-3",
+    "name": "Nano Banana 3",
+    "category": "image-generation",
+    "tagline": "8K AI images, native RGBA transparent PNGs and layers",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://nanobanana3generator.com",
+    "description": "Nano Banana 3 is a newly discovered AI product for image generation. 8K AI images, native RGBA transparent PNGs and layers.",
+    "tags": [
+      "Images",
+      "Image Generation"
+    ],
+    "features": [
+      "Generate visual concepts from prompts",
+      "Explore style and composition options",
+      "Create reusable creative assets",
+      "Iterate on visual directions quickly"
+    ],
+    "discoveredAt": "2026-12-14",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50890909",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "writereplay",
+    "name": "WriteReplay",
+    "category": "text-writing",
+    "tagline": "get replies written by a human, with AI-likelihood score",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://www.writereplay.com",
+    "description": "WriteReplay is a newly discovered AI product for text writing. get replies written by a human, with AI-likelihood score.",
+    "tags": [
+      "Writing",
+      "Text Writing"
+    ],
+    "features": [
+      "Create and refine written content",
+      "Summarize and restructure text",
+      "Adapt voice for different audiences",
+      "Move from prompt to draft quickly"
+    ],
+    "discoveredAt": "2026-12-14",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50890049",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "jiviq",
+    "name": "Jiviq",
+    "category": "customer-support",
+    "tagline": "AI customer support that answers from your own docs",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://jiviq.com",
+    "description": "Jiviq is a newly discovered AI product for customer support. AI customer support that answers from your own docs.",
+    "tags": [
+      "Customer support",
+      "Customer Support"
+    ],
+    "features": [
+      "Answer common customer questions",
+      "Assist human support workflows",
+      "Organize and route conversations",
+      "Improve service response time"
+    ],
+    "discoveredAt": "2026-12-14",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50886840",
+    "reviewStatus": "auto-discovered"
   }
 ]
