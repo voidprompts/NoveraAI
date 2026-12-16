@@ -49,9 +49,9 @@
     "state": "deferred"
   },
   "ai-prompt-chain-builder": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-18",
-    "nextReviewAt": "2026-12-02",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-16",
+    "nextReviewAt": "2026-12-30",
     "reason": "insufficient_official_text",
     "state": "deferred"
   },
@@ -91,9 +91,9 @@
     "state": "deferred"
   },
   "asktori": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-18",
-    "nextReviewAt": "2026-12-02",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-16",
+    "nextReviewAt": "2026-12-30",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
@@ -203,9 +203,9 @@
     "state": "deferred"
   },
   "chai-ui": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-18",
-    "nextReviewAt": "2026-12-02",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-16",
+    "nextReviewAt": "2026-12-30",
     "reason": "ambiguous_category",
     "state": "deferred"
   },
@@ -245,9 +245,9 @@
     "state": "deferred"
   },
   "craig": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-18",
-    "nextReviewAt": "2026-12-02",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-16",
+    "nextReviewAt": "2026-12-30",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -426,9 +426,9 @@
     "state": "deferred"
   },
   "hn-sieve": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-18",
-    "nextReviewAt": "2026-12-02",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-16",
+    "nextReviewAt": "2026-12-30",
     "reason": "insufficient_official_text",
     "state": "deferred"
   },
@@ -538,9 +538,9 @@
     "state": "deferred"
   },
   "marcus": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-18",
-    "nextReviewAt": "2026-12-02",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-16",
+    "nextReviewAt": "2026-12-30",
     "reason": "product_name_not_verified",
     "state": "deferred"
   },
@@ -552,9 +552,9 @@
     "state": "deferred"
   },
   "markitdown-ai": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-18",
-    "nextReviewAt": "2026-12-02",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-16",
+    "nextReviewAt": "2026-12-30",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -600,9 +600,9 @@
     "state": "deferred"
   },
   "not-quite-my-tempo": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-18",
-    "nextReviewAt": "2026-12-02",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-16",
+    "nextReviewAt": "2026-12-30",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -754,9 +754,9 @@
     "state": "deferred"
   },
   "sandkiln": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-18",
-    "nextReviewAt": "2026-12-02",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-16",
+    "nextReviewAt": "2026-12-30",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
@@ -887,9 +887,9 @@
     "state": "deferred"
   },
   "uidesigneditor": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-18",
-    "nextReviewAt": "2026-12-02",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-16",
+    "nextReviewAt": "2026-12-30",
     "reason": "fetch_or_parse_error:ValueError",
     "state": "deferred"
   },
@@ -971,9 +971,9 @@
     "state": "deferred"
   },
   "wisp": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-18",
-    "nextReviewAt": "2026-12-02",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-16",
+    "nextReviewAt": "2026-12-30",
     "reason": "insufficient_official_text",
     "state": "deferred"
   },
@@ -992,9 +992,9 @@
     "state": "deferred"
   },
   "xtract-production-2efc": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-18",
-    "nextReviewAt": "2026-12-02",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-16",
+    "nextReviewAt": "2026-12-30",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
