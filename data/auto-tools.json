@@ -8891,5 +8891,53 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50899639",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "phone-coding",
+    "name": "Phone Coding",
+    "category": "coding-development",
+    "tagline": "build a project directly in the AI apps on your phone",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://polyhelper.ai/phone-coding",
+    "description": "Phone Coding is a newly discovered AI product for coding development. build a project directly in the AI apps on your phone.",
+    "tags": [
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-16",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50920812",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "gist",
+    "name": "Gist",
+    "category": "coding-development",
+    "tagline": "In response to the 75MB of bloat post, I decided to try one in 75 lines :) Behold! https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f... It was 94 lines but I realized th",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
+    "description": "In response to the 75MB of bloat post, I decided to try one in 75 lines :) Behold! https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f... It was 94 lines but I realized the search tool is bloat. Bash can search web too! Also removing tools and just giving them bash actually improves performance of agents: https://news.ycombinator.com/item?id=50882234 Bash is all you need :) -- My actual daily driver is basic",
+    "tags": [
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-16",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50918700",
+    "reviewStatus": "auto-discovered"
   }
 ]

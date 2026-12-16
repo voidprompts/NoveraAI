@@ -3323,3 +3323,31 @@
 {"timestamp": "2026-12-16T00:20:21.581240+00:00", "event": "tool_staged_for_review", "slug": "swfactory", "category": "coding-development", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-16T00:20:21.581260+00:00", "event": "tool_staged_for_review", "slug": "postmote", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-16T00:20:21.581276+00:00", "event": "tool_staged_for_review", "slug": "strawly", "category": "research-knowledge", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-16T15:22:16.449628+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 27}
+{"timestamp": "2026-12-16T15:22:16.451575+00:00", "event": "candidate_rejected", "name": "Tokenkitty", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T15:22:16.451667+00:00", "event": "candidate_rejected", "name": "Volvoxcode", "reason": "duplicate"}
+{"timestamp": "2026-12-16T15:22:16.451723+00:00", "event": "candidate_rejected", "name": "Stealthbox", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T15:22:16.451779+00:00", "event": "candidate_rejected", "name": "Appstorestatistics", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T15:22:16.451839+00:00", "event": "candidate_rejected", "name": "Adoptasnowman", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T15:22:16.451940+00:00", "event": "candidate_rejected", "name": "AI-Swarms", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T15:22:16.451994+00:00", "event": "candidate_rejected", "name": "Scalix Desktop", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T15:22:16.452037+00:00", "event": "candidate_rejected", "name": "Reactifact", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T15:22:16.452092+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T15:22:16.452151+00:00", "event": "candidate_rejected", "name": "Apps", "reason": "blocked_or_invalid_url"}
+{"timestamp": "2026-12-16T15:22:16.452202+00:00", "event": "candidate_rejected", "name": "Momentum", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T15:22:16.452261+00:00", "event": "candidate_rejected", "name": "Hubnx Video", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T15:22:16.452307+00:00", "event": "candidate_rejected", "name": "Lazybuild", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T15:22:16.452351+00:00", "event": "candidate_rejected", "name": "Purr", "reason": "duplicate"}
+{"timestamp": "2026-12-16T15:22:16.452401+00:00", "event": "candidate_rejected", "name": "Entrpy", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T15:22:16.452456+00:00", "event": "candidate_rejected", "name": "Aivideowatch", "reason": "duplicate"}
+{"timestamp": "2026-12-16T15:22:16.452500+00:00", "event": "candidate_rejected", "name": "Kavach AI", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T15:22:16.452541+00:00", "event": "candidate_rejected", "name": "Topiki", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T15:22:16.452583+00:00", "event": "candidate_rejected", "name": "Callback", "reason": "duplicate"}
+{"timestamp": "2026-12-16T15:22:16.452625+00:00", "event": "candidate_rejected", "name": "Dez", "reason": "duplicate"}
+{"timestamp": "2026-12-16T15:22:16.452675+00:00", "event": "candidate_rejected", "name": "Authentic", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T15:22:16.452716+00:00", "event": "candidate_rejected", "name": "Fractal computing", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T15:22:16.452757+00:00", "event": "candidate_rejected", "name": "CV Maker", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T15:22:16.452807+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-16T15:22:16.452852+00:00", "event": "candidate_rejected", "name": "Musetta", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-16T15:22:16.457583+00:00", "event": "tool_staged_for_review", "slug": "phone-coding", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-16T15:22:16.457616+00:00", "event": "tool_staged_for_review", "slug": "gist", "category": "coding-development", "source": "Hacker News — Show HN AI"}
