@@ -3292,3 +3292,34 @@
 {"timestamp": "2026-12-14T20:49:17.045612+00:00", "event": "tool_staged_for_review", "slug": "nano-banana-3", "category": "image-generation", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-14T20:49:17.045640+00:00", "event": "tool_staged_for_review", "slug": "writereplay", "category": "text-writing", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-14T20:49:17.045664+00:00", "event": "tool_staged_for_review", "slug": "jiviq", "category": "customer-support", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-16T00:20:21.570140+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 30}
+{"timestamp": "2026-12-16T00:20:21.572366+00:00", "event": "candidate_rejected", "name": "Apps", "reason": "blocked_or_invalid_url"}
+{"timestamp": "2026-12-16T00:20:21.572497+00:00", "event": "candidate_rejected", "name": "Momentum", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T00:20:21.572581+00:00", "event": "candidate_rejected", "name": "Hubnx Video", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T00:20:21.572650+00:00", "event": "candidate_rejected", "name": "Lazybuild", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T00:20:21.572808+00:00", "event": "candidate_rejected", "name": "Purr", "reason": "duplicate"}
+{"timestamp": "2026-12-16T00:20:21.572895+00:00", "event": "candidate_rejected", "name": "Entrpy", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T00:20:21.573090+00:00", "event": "candidate_rejected", "name": "Kavach AI", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T00:20:21.573162+00:00", "event": "candidate_rejected", "name": "Topiki", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T00:20:21.573232+00:00", "event": "candidate_rejected", "name": "Callback", "reason": "duplicate"}
+{"timestamp": "2026-12-16T00:20:21.573297+00:00", "event": "candidate_rejected", "name": "Dez", "reason": "duplicate"}
+{"timestamp": "2026-12-16T00:20:21.573372+00:00", "event": "candidate_rejected", "name": "Authentic", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T00:20:21.573435+00:00", "event": "candidate_rejected", "name": "Fractal computing", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T00:20:21.573519+00:00", "event": "candidate_rejected", "name": "CV Maker", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T00:20:21.573601+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-16T00:20:21.573669+00:00", "event": "candidate_rejected", "name": "Musetta", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-16T00:20:21.573736+00:00", "event": "candidate_rejected", "name": "Bevyra", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-16T00:20:21.573811+00:00", "event": "candidate_rejected", "name": "Graview", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T00:20:21.573870+00:00", "event": "candidate_rejected", "name": "Minimo", "reason": "duplicate"}
+{"timestamp": "2026-12-16T00:20:21.573931+00:00", "event": "candidate_rejected", "name": "Orbvox", "reason": "article_not_product"}
+{"timestamp": "2026-12-16T00:20:21.574003+00:00", "event": "candidate_rejected", "name": "Dark Agents", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T00:20:21.574096+00:00", "event": "candidate_rejected", "name": "Silentgaps", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T00:20:21.574203+00:00", "event": "candidate_rejected", "name": "CADground", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T00:20:21.574312+00:00", "event": "candidate_rejected", "name": "Cubicle", "reason": "duplicate"}
+{"timestamp": "2026-12-16T00:20:21.574385+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T00:20:21.574444+00:00", "event": "candidate_rejected", "name": "CausalDamper", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T00:20:21.574600+00:00", "event": "candidate_rejected", "name": "BotBoughtBot", "reason": "low_confidence"}
+{"timestamp": "2026-12-16T00:20:21.581194+00:00", "event": "tool_staged_for_review", "slug": "aivideowatch", "category": "video-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-16T00:20:21.581240+00:00", "event": "tool_staged_for_review", "slug": "swfactory", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-16T00:20:21.581260+00:00", "event": "tool_staged_for_review", "slug": "postmote", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-16T00:20:21.581276+00:00", "event": "tool_staged_for_review", "slug": "strawly", "category": "research-knowledge", "source": "Hacker News — Show HN AI"}

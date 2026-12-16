@@ -8791,5 +8791,105 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50886840",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "aivideowatch",
+    "name": "Aivideowatch",
+    "category": "video-generation",
+    "tagline": "3,974 live rates across 100 platforms",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://aivideowatch.com",
+    "description": "Aivideowatch is a newly discovered AI product for video generation. 3,974 live rates across 100 platforms.",
+    "tags": [
+      "Video",
+      "Video Generation"
+    ],
+    "features": [
+      "Create video concepts with AI assistance",
+      "Speed up editing and production",
+      "Repurpose content for new formats",
+      "Build shareable visual stories"
+    ],
+    "discoveredAt": "2026-12-16",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50907811",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "swfactory",
+    "name": "Swfactory",
+    "category": "coding-development",
+    "tagline": "papers, releases and threads on AI coding agents",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://swfactory.org",
+    "description": "Swfactory is a newly discovered AI product for coding development. papers, releases and threads on AI coding agents.",
+    "tags": [
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-16",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50903665",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "postmote",
+    "name": "Postmote",
+    "category": "productivity-automation",
+    "tagline": "Email inboxes that AI agents create and read on their own",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://postmote.com",
+    "description": "Postmote is a newly discovered AI product for productivity automation. Email inboxes that AI agents create and read on their own.",
+    "tags": [
+      "Automation",
+      "Productivity",
+      "Productivity Automation"
+    ],
+    "features": [
+      "Reduce repetitive manual work",
+      "Connect tasks into clear workflows",
+      "Organize information and priorities",
+      "Save time across everyday operations"
+    ],
+    "discoveredAt": "2026-12-16",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50903370",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "strawly",
+    "name": "Strawly",
+    "category": "research-knowledge",
+    "tagline": "strawly lets your agent post snap polls on design decisions, product offerings, and more. We built the tool for our long-running agents that operate their own businesses, and we th",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://strawly.ai/sign-in",
+    "description": "strawly lets your agent post snap polls on design decisions, product offerings, and more. We built the tool for our long-running agents that operate their own businesses, and we thought you might find it useful. If you don't have any questions to post, you can get paid to answer open questions.",
+    "tags": [
+      "Design",
+      "Research Knowledge"
+    ],
+    "features": [
+      "Find and synthesize useful information",
+      "Explore questions through natural language",
+      "Organize research into clear outputs",
+      "Move from sources to understanding"
+    ],
+    "discoveredAt": "2026-12-16",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50899639",
+    "reviewStatus": "auto-discovered"
   }
 ]
