@@ -8939,5 +8939,81 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50918700",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "karea",
+    "name": "Karea",
+    "category": "productivity-automation",
+    "tagline": "No sign-up, on karea.app I started off setting up a Claude Code plugin that used my Macbook's Reminders app as a task manager, but with in-Claude UI. Worked for a few weeks, then I",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://karea.app",
+    "description": "No sign-up, on karea.app I started off setting up a Claude Code plugin that used my Macbook's Reminders app as a task manager, but with in-Claude UI. Worked for a few weeks, then I got tired of the bad UI and craved a richer experience that also helped me with my work tasks' context management. Each new session only had the codebase. I'd completely forgotten about the decisions from last week or the solutions we star",
+    "tags": [
+      "Developer",
+      "Productivity Automation"
+    ],
+    "features": [
+      "Reduce repetitive manual work",
+      "Connect tasks into clear workflows",
+      "Organize information and priorities",
+      "Save time across everyday operations"
+    ],
+    "discoveredAt": "2026-12-17",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50933468",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "better-humanizer",
+    "name": "Better Humanizer",
+    "category": "research-knowledge",
+    "tagline": "a free AI text humanizer that keeps citations",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://betterhumanizer.ai",
+    "description": "Better Humanizer is a newly discovered AI product for research knowledge. a free AI text humanizer that keeps citations.",
+    "tags": [
+      "Research",
+      "Research Knowledge"
+    ],
+    "features": [
+      "Find and synthesize useful information",
+      "Explore questions through natural language",
+      "Organize research into clear outputs",
+      "Move from sources to understanding"
+    ],
+    "discoveredAt": "2026-12-17",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50933380",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "ritto-ai",
+    "name": "Ritto AI",
+    "category": "productivity-automation",
+    "tagline": "teach a Windows app a web form task by example",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://ritto.ai",
+    "description": "Ritto AI is a newly discovered AI product for productivity automation. teach a Windows app a web form task by example.",
+    "tags": [
+      "Automation",
+      "Productivity",
+      "Productivity Automation"
+    ],
+    "features": [
+      "Reduce repetitive manual work",
+      "Connect tasks into clear workflows",
+      "Organize information and priorities",
+      "Save time across everyday operations"
+    ],
+    "discoveredAt": "2026-12-17",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50933243",
+    "reviewStatus": "auto-discovered"
   }
 ]

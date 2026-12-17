@@ -3351,3 +3351,33 @@
 {"timestamp": "2026-12-16T15:22:16.452852+00:00", "event": "candidate_rejected", "name": "Musetta", "reason": "generic_fallback_description"}
 {"timestamp": "2026-12-16T15:22:16.457583+00:00", "event": "tool_staged_for_review", "slug": "phone-coding", "category": "coding-development", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-16T15:22:16.457616+00:00", "event": "tool_staged_for_review", "slug": "gist", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-17T10:56:42.809162+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 29}
+{"timestamp": "2026-12-17T10:56:42.812217+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.812697+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-17T10:56:42.812774+00:00", "event": "candidate_rejected", "name": "PocketContext", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.812839+00:00", "event": "candidate_rejected", "name": "Hellofrommyai", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.812895+00:00", "event": "candidate_rejected", "name": "Visualaiml", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-17T10:56:42.812946+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-17T10:56:42.812996+00:00", "event": "candidate_rejected", "name": "Kram Relay", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.813056+00:00", "event": "candidate_rejected", "name": "Wisdomtable", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.813128+00:00", "event": "candidate_rejected", "name": "Local LLM Lab", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.813194+00:00", "event": "candidate_rejected", "name": "Tracy", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.813262+00:00", "event": "candidate_rejected", "name": "DRYScala", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.813326+00:00", "event": "candidate_rejected", "name": "Gradientgarden", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.813389+00:00", "event": "candidate_rejected", "name": "Monologue", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.813450+00:00", "event": "candidate_rejected", "name": "Autopilot", "reason": "duplicate"}
+{"timestamp": "2026-12-17T10:56:42.813513+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.813561+00:00", "event": "candidate_rejected", "name": "Notedux MCP", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.813615+00:00", "event": "candidate_rejected", "name": "Pocket Models", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.813672+00:00", "event": "candidate_rejected", "name": "Dssh", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.813720+00:00", "event": "candidate_rejected", "name": "Hushfall", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.813764+00:00", "event": "candidate_rejected", "name": "Phone Coding", "reason": "duplicate"}
+{"timestamp": "2026-12-17T10:56:42.813807+00:00", "event": "candidate_rejected", "name": "Tokenkitty", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.813855+00:00", "event": "candidate_rejected", "name": "Volvoxcode", "reason": "duplicate"}
+{"timestamp": "2026-12-17T10:56:42.813902+00:00", "event": "candidate_rejected", "name": "Stealthbox", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.813961+00:00", "event": "candidate_rejected", "name": "Appstorestatistics", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.814022+00:00", "event": "candidate_rejected", "name": "Adoptasnowman", "reason": "low_confidence"}
+{"timestamp": "2026-12-17T10:56:42.814079+00:00", "event": "candidate_rejected", "name": "Gist", "reason": "duplicate"}
+{"timestamp": "2026-12-17T10:56:42.819945+00:00", "event": "tool_staged_for_review", "slug": "karea", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-17T10:56:42.819989+00:00", "event": "tool_staged_for_review", "slug": "better-humanizer", "category": "research-knowledge", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-17T10:56:42.820005+00:00", "event": "tool_staged_for_review", "slug": "ritto-ai", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
