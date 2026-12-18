@@ -9015,5 +9015,155 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50933243",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "forge-independent",
+    "name": "Forge Independent",
+    "category": "productivity-automation",
+    "tagline": "Please share feedback you'd like to see. Happy to share code with you in exchange for advice and best practices. Thank you for checking it out",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://forge-independent.netly.workers.dev",
+    "description": "Please share feedback you'd like to see. Happy to share code with you in exchange for advice and best practices. Thank you for checking it out.",
+    "tags": [
+      "Developer",
+      "Productivity Automation"
+    ],
+    "features": [
+      "Reduce repetitive manual work",
+      "Connect tasks into clear workflows",
+      "Organize information and priorities",
+      "Save time across everyday operations"
+    ],
+    "discoveredAt": "2026-12-18",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50947774",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "ai-code-review",
+    "name": "AI Code Review",
+    "category": "coding-development",
+    "tagline": "open-source PR reviewer where a verifier argues back",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://hemanth1999k.github.io/ai-code-review",
+    "description": "A self-hosted PR reviewer for GitHub and Bitbucket. You comment /ai-review on a pull request; four agents (security, correctness, reliability, bloat) review it, then a separate model tries to prove each finding wrong before anything is posted. It also learns from your replies: answer a finding with \"by design\" or \"won't fix\" and it isn't raised again, on that pull request or (with a database) on later ones. Repeated.",
+    "tags": [
+      "Developer",
+      "Data",
+      "Design"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-18",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50946214",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "shown-hn",
+    "name": "Shown HN",
+    "category": "productivity-automation",
+    "tagline": "Quackle -- Let everyone text your AI assistant",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://quackle.io",
+    "description": "Shown HN is a newly discovered AI product for productivity automation. Quackle -- Let everyone text your AI assistant.",
+    "tags": [
+      "Automation",
+      "Productivity",
+      "Productivity Automation"
+    ],
+    "features": [
+      "Reduce repetitive manual work",
+      "Connect tasks into clear workflows",
+      "Organize information and priorities",
+      "Save time across everyday operations"
+    ],
+    "discoveredAt": "2026-12-18",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50941397",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "sudoer",
+    "name": "Sudoer",
+    "category": "coding-development",
+    "tagline": "a Vim-first IDE built around agent CLIs and actor-driven flows",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://coderats.llc",
+    "description": "Sudoer is a vim-first IDE that blends agentic CLIs, Neovim, and other terminal apps with an actor-driven workflow engine. Deterministic work runs as flows, text-based actor graph definitions, so token spend stays focused on generative tasks. Actors are Rust types or WASM modules serving as feeds, filters, functions, fittings, and fixtures. Communication between actors is pure messaging built on top of a Rust-based NA",
+    "tags": [
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-18",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50939015",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "ai-fruit",
+    "name": "AI Fruit",
+    "category": "video-generation",
+    "tagline": "talking fruit short videos in the browser",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://aifruit.video",
+    "description": "AI Fruit is a newly discovered AI product for video generation. talking fruit short videos in the browser.",
+    "tags": [
+      "Video",
+      "Video Generation"
+    ],
+    "features": [
+      "Create video concepts with AI assistance",
+      "Speed up editing and production",
+      "Repurpose content for new formats",
+      "Build shareable visual stories"
+    ],
+    "discoveredAt": "2026-12-18",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50938634",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "dockazor",
+    "name": "Dockazor",
+    "category": "coding-development",
+    "tagline": "a Mac app to run coding agents in parallel",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://www.dockazor.com",
+    "description": "Dockazor is a newly discovered AI product for coding development. a Mac app to run coding agents in parallel.",
+    "tags": [
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-18",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50936654",
+    "reviewStatus": "auto-discovered"
   }
 ]

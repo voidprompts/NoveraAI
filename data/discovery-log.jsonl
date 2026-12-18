@@ -3381,3 +3381,30 @@
 {"timestamp": "2026-12-17T10:56:42.819945+00:00", "event": "tool_staged_for_review", "slug": "karea", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-17T10:56:42.819989+00:00", "event": "tool_staged_for_review", "slug": "better-humanizer", "category": "research-knowledge", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-17T10:56:42.820005+00:00", "event": "tool_staged_for_review", "slug": "ritto-ai", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-18T10:31:04.248839+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 26}
+{"timestamp": "2026-12-18T10:31:04.250558+00:00", "event": "candidate_rejected", "name": "AI Tank Arena", "reason": "low_confidence"}
+{"timestamp": "2026-12-18T10:31:04.250730+00:00", "event": "candidate_rejected", "name": "CodeSculpt", "reason": "duplicate"}
+{"timestamp": "2026-12-18T10:31:04.250801+00:00", "event": "candidate_rejected", "name": "Local AI assistant blueprint", "reason": "duplicate"}
+{"timestamp": "2026-12-18T10:31:04.250948+00:00", "event": "candidate_rejected", "name": "Patzer", "reason": "low_confidence"}
+{"timestamp": "2026-12-18T10:31:04.251060+00:00", "event": "candidate_rejected", "name": "Aiautomationforbeginners", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-18T10:31:04.251109+00:00", "event": "candidate_rejected", "name": "Mythra", "reason": "low_confidence"}
+{"timestamp": "2026-12-18T10:31:04.251238+00:00", "event": "candidate_rejected", "name": "Jotlee", "reason": "low_confidence"}
+{"timestamp": "2026-12-18T10:31:04.251287+00:00", "event": "candidate_rejected", "name": "Vdevai", "reason": "article_not_product"}
+{"timestamp": "2026-12-18T10:31:04.251367+00:00", "event": "candidate_rejected", "name": "Prison", "reason": "duplicate"}
+{"timestamp": "2026-12-18T10:31:04.251414+00:00", "event": "candidate_rejected", "name": "Monaa-Guard", "reason": "low_confidence"}
+{"timestamp": "2026-12-18T10:31:04.251471+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-18T10:31:04.251517+00:00", "event": "candidate_rejected", "name": "Mailspring 2.0", "reason": "duplicate"}
+{"timestamp": "2026-12-18T10:31:04.251564+00:00", "event": "candidate_rejected", "name": "Wovi", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-18T10:31:04.251630+00:00", "event": "candidate_rejected", "name": "profiler-md", "reason": "duplicate"}
+{"timestamp": "2026-12-18T10:31:04.251686+00:00", "event": "candidate_rejected", "name": "Permanent AI Memory", "reason": "low_confidence"}
+{"timestamp": "2026-12-18T10:31:04.251731+00:00", "event": "candidate_rejected", "name": "Boorix", "reason": "low_confidence"}
+{"timestamp": "2026-12-18T10:31:04.251785+00:00", "event": "candidate_rejected", "name": "Impulselabs", "reason": "low_confidence"}
+{"timestamp": "2026-12-18T10:31:04.251859+00:00", "event": "candidate_rejected", "name": "OpenSpans", "reason": "low_confidence"}
+{"timestamp": "2026-12-18T10:31:04.251904+00:00", "event": "candidate_rejected", "name": "PocketCMS", "reason": "duplicate"}
+{"timestamp": "2026-12-18T10:31:04.251946+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-18T10:31:04.257355+00:00", "event": "tool_staged_for_review", "slug": "forge-independent", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-18T10:31:04.257403+00:00", "event": "tool_staged_for_review", "slug": "ai-code-review", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-18T10:31:04.257419+00:00", "event": "tool_staged_for_review", "slug": "shown-hn", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-18T10:31:04.257431+00:00", "event": "tool_staged_for_review", "slug": "sudoer", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-18T10:31:04.257442+00:00", "event": "tool_staged_for_review", "slug": "ai-fruit", "category": "video-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-18T10:31:04.257454+00:00", "event": "tool_staged_for_review", "slug": "dockazor", "category": "coding-development", "source": "Hacker News — Show HN AI"}
