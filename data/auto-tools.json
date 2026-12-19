@@ -9165,5 +9165,209 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50936654",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "ctrl-why",
+    "name": "Ctrl+Why",
+    "category": "coding-development",
+    "tagline": "see why a line of code exists before an AI agent deletes it",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://ctrlwhy.web.app",
+    "description": "Ctrl+Why is a newly discovered AI product for coding development. see why a line of code exists before an AI agent deletes it.",
+    "tags": [
+      "Developer",
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-19",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50963479",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "distribution-factory",
+    "name": "Distribution Factory",
+    "category": "marketing-sales",
+    "tagline": "Manage Ad Campaigns from Claude Code or Codex",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://telosplatforms.com/products/distribution-factory",
+    "description": "Distribution Factory is a newly discovered AI product for marketing sales. Manage Ad Campaigns from Claude Code or Codex.",
+    "tags": [
+      "Developer",
+      "Marketing",
+      "Sales"
+    ],
+    "features": [
+      "Create campaign-ready material",
+      "Support prospect and customer research",
+      "Personalize outreach at scale",
+      "Improve repeatable growth workflows"
+    ],
+    "discoveredAt": "2026-12-19",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50958480",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "niblings",
+    "name": "Niblings",
+    "category": "audio-music",
+    "tagline": "a voice AI agent like Muse Charm, running on a $29 puck",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://bloodynora.ai",
+    "description": "Niblings is a newly discovered AI product for audio music. a voice AI agent like Muse Charm, running on a $29 puck.",
+    "tags": [
+      "Voice",
+      "Music",
+      "Audio Music"
+    ],
+    "features": [
+      "Create or enhance spoken and musical audio",
+      "Work through a simple creative interface",
+      "Export audio for common workflows",
+      "Iterate on sound and voice ideas"
+    ],
+    "discoveredAt": "2026-12-19",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50957440",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "peeky",
+    "name": "Peeky",
+    "category": "productivity-automation",
+    "tagline": "Real-time AI assistant for meetings, no bot joins the call",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://thepeeky.com",
+    "description": "Peeky is a newly discovered AI product for productivity automation. Real-time AI assistant for meetings, no bot joins the call.",
+    "tags": [
+      "Automation",
+      "Productivity",
+      "Productivity Automation"
+    ],
+    "features": [
+      "Reduce repetitive manual work",
+      "Connect tasks into clear workflows",
+      "Organize information and priorities",
+      "Save time across everyday operations"
+    ],
+    "discoveredAt": "2026-12-19",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50956665",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "saner-ai",
+    "name": "Saner.ai",
+    "category": "productivity-automation",
+    "tagline": "a self-organizing planner for notes, todos, and calendar",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://www.saner.ai",
+    "description": "Saner.ai is a newly discovered AI product for productivity automation. a self-organizing planner for notes, todos, and calendar.",
+    "tags": [
+      "Automation",
+      "Productivity",
+      "Productivity Automation"
+    ],
+    "features": [
+      "Reduce repetitive manual work",
+      "Connect tasks into clear workflows",
+      "Organize information and priorities",
+      "Save time across everyday operations"
+    ],
+    "discoveredAt": "2026-12-19",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50951987",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "dcut-studio",
+    "name": "dcut.studio",
+    "category": "video-generation",
+    "tagline": "Auto-expand simple prompts into cinematic AI video prompt",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://dcut.studio",
+    "description": "dcut.studio is a newly discovered AI product for video generation. Auto-expand simple prompts into cinematic AI video prompt.",
+    "tags": [
+      "Video",
+      "Video Generation"
+    ],
+    "features": [
+      "Create video concepts with AI assistance",
+      "Speed up editing and production",
+      "Repurpose content for new formats",
+      "Build shareable visual stories"
+    ],
+    "discoveredAt": "2026-12-19",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50951707",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "phototosticker-ai",
+    "name": "Phototosticker.ai",
+    "category": "image-generation",
+    "tagline": "Browser-local ONNX photo and GIF sticker maker",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://phototosticker.ai",
+    "description": "Phototosticker.ai is a newly discovered AI product for image generation. Browser-local ONNX photo and GIF sticker maker.",
+    "tags": [
+      "Images",
+      "Image Generation"
+    ],
+    "features": [
+      "Generate visual concepts from prompts",
+      "Explore style and composition options",
+      "Create reusable creative assets",
+      "Iterate on visual directions quickly"
+    ],
+    "discoveredAt": "2026-12-19",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50951674",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "colorize-photos",
+    "name": "Colorize.photos",
+    "category": "image-generation",
+    "tagline": "Free AI tool to colorize black and white photos",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://colorize.photos",
+    "description": "Colorize.photos is a newly discovered AI product for image generation. Free AI tool to colorize black and white photos.",
+    "tags": [
+      "Images",
+      "Image Generation"
+    ],
+    "features": [
+      "Generate visual concepts from prompts",
+      "Explore style and composition options",
+      "Create reusable creative assets",
+      "Iterate on visual directions quickly"
+    ],
+    "discoveredAt": "2026-12-19",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50950575",
+    "reviewStatus": "auto-discovered"
   }
 ]

@@ -3408,3 +3408,29 @@
 {"timestamp": "2026-12-18T10:31:04.257431+00:00", "event": "tool_staged_for_review", "slug": "sudoer", "category": "coding-development", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-18T10:31:04.257442+00:00", "event": "tool_staged_for_review", "slug": "ai-fruit", "category": "video-generation", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-18T10:31:04.257454+00:00", "event": "tool_staged_for_review", "slug": "dockazor", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-19T10:00:24.008591+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 29}
+{"timestamp": "2026-12-19T10:00:24.011423+00:00", "event": "candidate_rejected", "name": "Macremote", "reason": "low_confidence"}
+{"timestamp": "2026-12-19T10:00:24.011546+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-19T10:00:24.011660+00:00", "event": "candidate_rejected", "name": "Ronce", "reason": "low_confidence"}
+{"timestamp": "2026-12-19T10:00:24.011791+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-19T10:00:24.011891+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-19T10:00:24.012140+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-19T10:00:24.012303+00:00", "event": "candidate_rejected", "name": "Knowthyself", "reason": "low_confidence"}
+{"timestamp": "2026-12-19T10:00:24.012425+00:00", "event": "candidate_rejected", "name": "Socketindex", "reason": "low_confidence"}
+{"timestamp": "2026-12-19T10:00:24.012527+00:00", "event": "candidate_rejected", "name": "Theta Organism", "reason": "low_confidence"}
+{"timestamp": "2026-12-19T10:00:24.012625+00:00", "event": "candidate_rejected", "name": "NovaCPP", "reason": "low_confidence"}
+{"timestamp": "2026-12-19T10:00:24.012744+00:00", "event": "candidate_rejected", "name": "So", "reason": "low_confidence"}
+{"timestamp": "2026-12-19T10:00:24.012844+00:00", "event": "candidate_rejected", "name": "Twitter", "reason": "low_confidence"}
+{"timestamp": "2026-12-19T10:00:24.012960+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-19T10:00:24.013066+00:00", "event": "candidate_rejected", "name": "Almanac", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-19T10:00:24.013225+00:00", "event": "candidate_rejected", "name": "Firma", "reason": "low_confidence"}
+{"timestamp": "2026-12-19T10:00:24.013452+00:00", "event": "candidate_rejected", "name": "Store", "reason": "low_confidence"}
+{"timestamp": "2026-12-19T10:00:24.013559+00:00", "event": "candidate_rejected", "name": "Lispm", "reason": "low_confidence"}
+{"timestamp": "2026-12-19T10:00:24.021192+00:00", "event": "tool_staged_for_review", "slug": "ctrl-why", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-19T10:00:24.021245+00:00", "event": "tool_staged_for_review", "slug": "distribution-factory", "category": "marketing-sales", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-19T10:00:24.021286+00:00", "event": "tool_staged_for_review", "slug": "niblings", "category": "audio-music", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-19T10:00:24.021322+00:00", "event": "tool_staged_for_review", "slug": "peeky", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-19T10:00:24.021356+00:00", "event": "tool_staged_for_review", "slug": "saner-ai", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-19T10:00:24.021388+00:00", "event": "tool_staged_for_review", "slug": "dcut-studio", "category": "video-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-19T10:00:24.021419+00:00", "event": "tool_staged_for_review", "slug": "phototosticker-ai", "category": "image-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-19T10:00:24.021461+00:00", "event": "tool_staged_for_review", "slug": "colorize-photos", "category": "image-generation", "source": "Hacker News — Show HN AI"}
