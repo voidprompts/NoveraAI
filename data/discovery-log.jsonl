@@ -3434,3 +3434,35 @@
 {"timestamp": "2026-12-19T10:00:24.021388+00:00", "event": "tool_staged_for_review", "slug": "dcut-studio", "category": "video-generation", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-19T10:00:24.021419+00:00", "event": "tool_staged_for_review", "slug": "phototosticker-ai", "category": "image-generation", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-19T10:00:24.021461+00:00", "event": "tool_staged_for_review", "slug": "colorize-photos", "category": "image-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-20T10:06:38.485244+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 31}
+{"timestamp": "2026-12-20T10:06:38.487893+00:00", "event": "candidate_rejected", "name": "AIMiracle", "reason": "low_confidence"}
+{"timestamp": "2026-12-20T10:06:38.488158+00:00", "event": "candidate_rejected", "name": "Xibe", "reason": "duplicate"}
+{"timestamp": "2026-12-20T10:06:38.488375+00:00", "event": "candidate_rejected", "name": "Tools", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-20T10:06:38.488629+00:00", "event": "candidate_rejected", "name": "Tokenppr", "reason": "low_confidence"}
+{"timestamp": "2026-12-20T10:06:38.488752+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-20T10:06:38.488852+00:00", "event": "candidate_rejected", "name": "MerlonWAF", "reason": "low_confidence"}
+{"timestamp": "2026-12-20T10:06:38.488950+00:00", "event": "candidate_rejected", "name": "AI Plan Diff", "reason": "low_confidence"}
+{"timestamp": "2026-12-20T10:06:38.489048+00:00", "event": "candidate_rejected", "name": "Jwaschkau", "reason": "low_confidence"}
+{"timestamp": "2026-12-20T10:06:38.489231+00:00", "event": "candidate_rejected", "name": "Ask HN", "reason": "low_confidence"}
+{"timestamp": "2026-12-20T10:06:38.489349+00:00", "event": "candidate_rejected", "name": "Gitlab", "reason": "outside_directory_scope"}
+{"timestamp": "2026-12-20T10:06:38.489572+00:00", "event": "candidate_rejected", "name": "Guess What AI's Think", "reason": "low_confidence"}
+{"timestamp": "2026-12-20T10:06:38.489681+00:00", "event": "candidate_rejected", "name": "Aura v0.3.0", "reason": "low_confidence"}
+{"timestamp": "2026-12-20T10:06:38.489782+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-20T10:06:38.489885+00:00", "event": "candidate_rejected", "name": "Aichesschampionship", "reason": "low_confidence"}
+{"timestamp": "2026-12-20T10:06:38.489988+00:00", "event": "candidate_rejected", "name": "Weeknights", "reason": "low_confidence"}
+{"timestamp": "2026-12-20T10:06:38.490159+00:00", "event": "candidate_rejected", "name": "Eyro.ai", "reason": "duplicate"}
+{"timestamp": "2026-12-20T10:06:38.490289+00:00", "event": "candidate_rejected", "name": "Video-CI-gates", "reason": "duplicate"}
+{"timestamp": "2026-12-20T10:06:38.490450+00:00", "event": "candidate_rejected", "name": "Sanshead", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-20T10:06:38.490618+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-20T10:06:38.490713+00:00", "event": "candidate_rejected", "name": "Ctrl+Why", "reason": "duplicate"}
+{"timestamp": "2026-12-20T10:06:38.490827+00:00", "event": "candidate_rejected", "name": "Macremote", "reason": "low_confidence"}
+{"timestamp": "2026-12-20T10:06:38.490922+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-20T10:06:38.491051+00:00", "event": "candidate_rejected", "name": "Ronce", "reason": "low_confidence"}
+{"timestamp": "2026-12-20T10:06:38.491237+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-20T10:06:38.498968+00:00", "event": "tool_staged_for_review", "slug": "capyrun", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-20T10:06:38.499022+00:00", "event": "tool_staged_for_review", "slug": "ai-singularity-dashboard", "category": "data-analytics", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-20T10:06:38.499079+00:00", "event": "tool_staged_for_review", "slug": "veriline", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-20T10:06:38.499120+00:00", "event": "tool_staged_for_review", "slug": "guise", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-20T10:06:38.499153+00:00", "event": "tool_staged_for_review", "slug": "myenhancer", "category": "image-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-20T10:06:38.499185+00:00", "event": "tool_staged_for_review", "slug": "sentinel", "category": "customer-support", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-20T10:06:38.499217+00:00", "event": "tool_staged_for_review", "slug": "ottu", "category": "video-generation", "source": "Hacker News — Show HN AI"}

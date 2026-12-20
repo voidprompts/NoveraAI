@@ -9369,5 +9369,180 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50950575",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "capyrun",
+    "name": "CapyRun",
+    "category": "productivity-automation",
+    "tagline": "Turn plain-language tasks into local, sandboxed AI apps",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://capy.run",
+    "description": "CapyRun is a newly discovered AI product for productivity automation. Turn plain-language tasks into local, sandboxed AI apps.",
+    "tags": [
+      "Automation",
+      "Productivity",
+      "Productivity Automation"
+    ],
+    "features": [
+      "Reduce repetitive manual work",
+      "Connect tasks into clear workflows",
+      "Organize information and priorities",
+      "Save time across everyday operations"
+    ],
+    "discoveredAt": "2026-12-20",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50973385",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "ai-singularity-dashboard",
+    "name": "AI Singularity Dashboard",
+    "category": "data-analytics",
+    "tagline": "A two-track CES bottleneck index",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://dyz.io/en/singularity",
+    "description": "AI Singularity Dashboard is a newly discovered AI product for data analytics. A two-track CES bottleneck index.",
+    "tags": [
+      "Data",
+      "Data Analytics"
+    ],
+    "features": [
+      "Ask natural-language questions of data",
+      "Find patterns and useful signals",
+      "Create clear charts and summaries",
+      "Share insights with a wider team"
+    ],
+    "discoveredAt": "2026-12-20",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50973128",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "veriline",
+    "name": "VeriLine",
+    "category": "coding-development",
+    "tagline": "SoC Approval and LLM gateway attestation for AI code",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://veriline.org",
+    "description": "VeriLine is a newly discovered AI product for coding development. SoC Approval and LLM gateway attestation for AI code.",
+    "tags": [
+      "Developer",
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-20",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50969600",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "guise",
+    "name": "Guise",
+    "category": "coding-development",
+    "tagline": "A profile switcher for Claude Code, Codex, and other CLI tools",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://guise.nightmode.dev",
+    "description": "I work across multiple contracts, each with its own GitHub, cloud, and AI coding accounts. I got tired of switching accounts in half a dozen CLI tools every time I changed projects, so I built Guise to switch them all at once, either with a single command or automatically when I cd into a project. Guise can also facilitate sharing of skills, AGENTS.md/CLAUDE.md files, and more, and leverages existing configuration ma",
+    "tags": [
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-20",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50968169",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "myenhancer",
+    "name": "MyEnhancer",
+    "category": "image-generation",
+    "tagline": "AI photo enhancer with daily free credits",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://myenhancer.com",
+    "description": "MyEnhancer is a newly discovered AI product for image generation. AI photo enhancer with daily free credits.",
+    "tags": [
+      "Images",
+      "Image Generation"
+    ],
+    "features": [
+      "Generate visual concepts from prompts",
+      "Explore style and composition options",
+      "Create reusable creative assets",
+      "Iterate on visual directions quickly"
+    ],
+    "discoveredAt": "2026-12-20",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50966447",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "sentinel",
+    "name": "Sentinel",
+    "category": "customer-support",
+    "tagline": "OSS Authorization Platform for Microservices and AI Agents",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://narioinc.github.io/sentinel-v2",
+    "description": "Sentinel is a newly discovered AI product for customer support. OSS Authorization Platform for Microservices and AI Agents.",
+    "tags": [
+      "Customer support",
+      "Customer Support"
+    ],
+    "features": [
+      "Answer common customer questions",
+      "Assist human support workflows",
+      "Organize and route conversations",
+      "Improve service response time"
+    ],
+    "discoveredAt": "2026-12-20",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50964253",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "ottu",
+    "name": "Ottu",
+    "category": "video-generation",
+    "tagline": "a Mac clipboard manager that redacts secrets pasted into AI apps",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://aruvisoft.in/ottu",
+    "description": "Ottu is a newly discovered AI product for video generation. a Mac clipboard manager that redacts secrets pasted into AI apps.",
+    "tags": [
+      "Video",
+      "Video Generation"
+    ],
+    "features": [
+      "Create video concepts with AI assistance",
+      "Speed up editing and production",
+      "Repurpose content for new formats",
+      "Build shareable visual stories"
+    ],
+    "discoveredAt": "2026-12-20",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50963882",
+    "reviewStatus": "auto-discovered"
   }
 ]
