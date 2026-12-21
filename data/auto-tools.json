@@ -9544,5 +9544,54 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50963882",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "compunity",
+    "name": "Compunity",
+    "category": "audio-music",
+    "tagline": "Hey, compunity connects to your audio channel and transcribes it locally. No cloud and it's free. Cheers, Massi",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://compunity.ai/en/solutions/meeting-notes",
+    "description": "Compunity is a newly discovered AI product for audio music. Hey, compunity connects to your audio channel and transcribes it locally. No cloud and it's free. Cheers, Massi.",
+    "tags": [
+      "Music",
+      "Audio Music"
+    ],
+    "features": [
+      "Create or enhance spoken and musical audio",
+      "Work through a simple creative interface",
+      "Export audio for common workflows",
+      "Iterate on sound and voice ideas"
+    ],
+    "discoveredAt": "2026-12-21",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50982187",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "motionscript",
+    "name": "Motionscript",
+    "category": "video-generation",
+    "tagline": "open-source motion graphics for humans and AI agents",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://motionscript.dev",
+    "description": "Motionscript is an open source engine for building powerful 2D and 3D motion graphics while providing a visual editor for humans and agents alike to work on it.",
+    "tags": [
+      "Video Generation"
+    ],
+    "features": [
+      "Create video concepts with AI assistance",
+      "Speed up editing and production",
+      "Repurpose content for new formats",
+      "Build shareable visual stories"
+    ],
+    "discoveredAt": "2026-12-21",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50980645",
+    "reviewStatus": "auto-discovered"
   }
 ]
