@@ -55,6 +55,13 @@
     "reason": "insufficient_official_text",
     "state": "deferred"
   },
+  "ai-workflows": {
+    "attempts": 1,
+    "lastReviewedAt": "2026-12-21",
+    "nextReviewAt": "2027-01-04",
+    "reason": "official_evidence_conflicts_with_staged_category",
+    "state": "deferred"
+  },
   "aidcrew-v0-3": {
     "attempts": 4,
     "lastReviewedAt": "2026-11-25",
@@ -165,6 +172,13 @@
     "lastReviewedAt": "2026-11-27",
     "nextReviewAt": "2026-12-27",
     "reason": "ambiguous_category",
+    "state": "deferred"
+  },
+  "bugtape": {
+    "attempts": 1,
+    "lastReviewedAt": "2026-12-21",
+    "nextReviewAt": "2027-01-04",
+    "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
   "burning-bridges-ai": {
@@ -314,11 +328,25 @@
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
+  "everygen-ai": {
+    "attempts": 1,
+    "lastReviewedAt": "2026-12-21",
+    "nextReviewAt": "2027-01-04",
+    "reason": "ambiguous_category",
+    "state": "deferred"
+  },
   "fata": {
     "attempts": 4,
     "lastReviewedAt": "2026-12-03",
     "nextReviewAt": "2027-01-02",
     "reason": "insufficient_official_text",
+    "state": "deferred"
+  },
+  "files-magic-ai": {
+    "attempts": 1,
+    "lastReviewedAt": "2026-12-21",
+    "nextReviewAt": "2027-01-04",
+    "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
   "filmstudio": {
@@ -411,6 +439,13 @@
     "reason": "insufficient_official_text",
     "state": "deferred"
   },
+  "hackerscad": {
+    "attempts": 1,
+    "lastReviewedAt": "2026-12-21",
+    "nextReviewAt": "2027-01-04",
+    "reason": "fewer_than_three_product_specific_capabilities",
+    "state": "deferred"
+  },
   "halv": {
     "attempts": 2,
     "lastReviewedAt": "2026-12-18",
@@ -419,10 +454,17 @@
     "state": "deferred"
   },
   "hieraticbench": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-20",
-    "nextReviewAt": "2026-12-20",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-21",
+    "nextReviewAt": "2027-01-20",
     "reason": "official_pages_lack_product_evidence",
+    "state": "deferred"
+  },
+  "hipath-ai": {
+    "attempts": 1,
+    "lastReviewedAt": "2026-12-21",
+    "nextReviewAt": "2027-01-04",
+    "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
   "hn-sieve": {
@@ -495,6 +537,13 @@
     "reason": "official_pages_lack_product_evidence",
     "state": "deferred"
   },
+  "ki-song-erstellen": {
+    "attempts": 1,
+    "lastReviewedAt": "2026-12-21",
+    "nextReviewAt": "2027-01-04",
+    "reason": "official_pages_lack_explicit_ai_evidence",
+    "state": "deferred"
+  },
   "kuvu": {
     "attempts": 4,
     "lastReviewedAt": "2026-11-27",
@@ -517,10 +566,10 @@
     "state": "deferred"
   },
   "limma": {
-    "attempts": 1,
-    "lastReviewedAt": "2026-11-23",
-    "nextReviewAt": "2026-12-07",
-    "reason": "fewer_than_three_product_specific_capabilities",
+    "attempts": 2,
+    "lastReviewedAt": "2026-12-21",
+    "nextReviewAt": "2027-01-04",
+    "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
   "llm-motion-graphics-benchmark": {
@@ -621,9 +670,9 @@
     "state": "deferred"
   },
   "open-components": {
-    "attempts": 2,
-    "lastReviewedAt": "2026-12-07",
-    "nextReviewAt": "2026-12-21",
+    "attempts": 3,
+    "lastReviewedAt": "2026-12-21",
+    "nextReviewAt": "2027-01-20",
     "reason": "official_pages_lack_product_evidence",
     "state": "deferred"
   },
@@ -723,6 +772,13 @@
     "lastReviewedAt": "2026-12-04",
     "nextReviewAt": "2027-01-03",
     "reason": "official_pages_lack_explicit_ai_evidence",
+    "state": "deferred"
+  },
+  "race-radar": {
+    "attempts": 1,
+    "lastReviewedAt": "2026-12-21",
+    "nextReviewAt": "2027-01-04",
+    "reason": "official_pages_lack_product_evidence",
     "state": "deferred"
   },
   "real-design-benchmark": {
@@ -975,6 +1031,13 @@
     "lastReviewedAt": "2026-12-03",
     "nextReviewAt": "2027-01-02",
     "reason": "official_pages_lack_explicit_ai_evidence",
+    "state": "deferred"
+  },
+  "vu": {
+    "attempts": 1,
+    "lastReviewedAt": "2026-12-21",
+    "nextReviewAt": "2027-01-04",
+    "reason": "insufficient_official_text",
     "state": "deferred"
   },
   "wisp": {
