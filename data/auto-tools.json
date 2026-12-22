@@ -9593,5 +9593,55 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50980645",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "ledger",
+    "name": "Ledger",
+    "category": "productivity-automation",
+    "tagline": "Gladiator Bench is a head to head benchmark that races two models against the same task, with the same configs and instructions, and then shows which model did better on successful",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://ledger.gladiatorbench.com",
+    "description": "Gladiator Bench is a head to head benchmark that races two models against the same task, with the same configs and instructions, and then shows which model did better on successful completion, token usage, token efficiency, cost, and speed. Public benchmarks answer someone else's questions, ranks models on someone else's task efficiency. Businesses need to be able to see how a model will work on their workflows speci",
+    "tags": [
+      "Productivity Automation"
+    ],
+    "features": [
+      "Reduce repetitive manual work",
+      "Connect tasks into clear workflows",
+      "Organize information and priorities",
+      "Save time across everyday operations"
+    ],
+    "discoveredAt": "2026-12-22",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50995389",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "orbit",
+    "name": "Orbit",
+    "category": "audio-music",
+    "tagline": "the private, voice-enabled AI cockpit for Mac",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://nexansa.com/orbit",
+    "description": "Orbit is a newly discovered AI product for audio music. the private, voice-enabled AI cockpit for Mac.",
+    "tags": [
+      "Voice",
+      "Music",
+      "Audio Music"
+    ],
+    "features": [
+      "Create or enhance spoken and musical audio",
+      "Work through a simple creative interface",
+      "Export audio for common workflows",
+      "Iterate on sound and voice ideas"
+    ],
+    "discoveredAt": "2026-12-22",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50993200",
+    "reviewStatus": "auto-discovered"
   }
 ]

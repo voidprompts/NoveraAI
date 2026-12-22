@@ -3498,3 +3498,33 @@
 {"timestamp": "2026-12-21T11:46:55.718318+00:00", "event": "candidate_rejected", "name": "Aura v0.3.0", "reason": "low_confidence"}
 {"timestamp": "2026-12-21T11:46:55.723880+00:00", "event": "tool_staged_for_review", "slug": "compunity", "category": "audio-music", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-21T11:46:55.723922+00:00", "event": "tool_staged_for_review", "slug": "motionscript", "category": "video-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-22T11:33:15.948380+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 29}
+{"timestamp": "2026-12-22T11:33:15.952778+00:00", "event": "candidate_rejected", "name": "Kyde", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.952964+00:00", "event": "candidate_rejected", "name": "Robot Arm Operations", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.953169+00:00", "event": "candidate_rejected", "name": "Tokenrate", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.953599+00:00", "event": "candidate_rejected", "name": "Ai Arena", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-22T11:33:15.953813+00:00", "event": "candidate_rejected", "name": "How HN", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.953972+00:00", "event": "candidate_rejected", "name": "Davinci3D", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.954155+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.954316+00:00", "event": "candidate_rejected", "name": "Browser4Agent", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.954478+00:00", "event": "candidate_rejected", "name": "SwarmCNS", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.954667+00:00", "event": "candidate_rejected", "name": "Technic", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.954841+00:00", "event": "candidate_rejected", "name": "Agent View", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.955135+00:00", "event": "candidate_rejected", "name": "FirstLaw", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.955316+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.955495+00:00", "event": "candidate_rejected", "name": "Poros", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.955685+00:00", "event": "candidate_rejected", "name": "Christmasquarrel", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.955859+00:00", "event": "candidate_rejected", "name": "Percival", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.955950+00:00", "event": "candidate_rejected", "name": "AI-bill-to-focus", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.956031+00:00", "event": "candidate_rejected", "name": "Firstdayontheinternet", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.956110+00:00", "event": "candidate_rejected", "name": "BoxLite", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.956185+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.956278+00:00", "event": "candidate_rejected", "name": "Olivares", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.956351+00:00", "event": "candidate_rejected", "name": "Roomkey", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.956425+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-22T11:33:15.956514+00:00", "event": "candidate_rejected", "name": "Playwinterpost", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.956595+00:00", "event": "candidate_rejected", "name": "AI Data Brokerage", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-22T11:33:15.956711+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.956808+00:00", "event": "candidate_rejected", "name": "Agent-compress", "reason": "low_confidence"}
+{"timestamp": "2026-12-22T11:33:15.964952+00:00", "event": "tool_staged_for_review", "slug": "ledger", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-22T11:33:15.965005+00:00", "event": "tool_staged_for_review", "slug": "orbit", "category": "audio-music", "source": "Hacker News — Show HN AI"}
