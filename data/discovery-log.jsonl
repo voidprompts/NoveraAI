@@ -3528,3 +3528,28 @@
 {"timestamp": "2026-12-22T11:33:15.956808+00:00", "event": "candidate_rejected", "name": "Agent-compress", "reason": "low_confidence"}
 {"timestamp": "2026-12-22T11:33:15.964952+00:00", "event": "tool_staged_for_review", "slug": "ledger", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-22T11:33:15.965005+00:00", "event": "tool_staged_for_review", "slug": "orbit", "category": "audio-music", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-23T11:27:49.687493+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 24}
+{"timestamp": "2026-12-23T11:27:49.689250+00:00", "event": "candidate_rejected", "name": "Shelp", "reason": "low_confidence"}
+{"timestamp": "2026-12-23T11:27:49.689363+00:00", "event": "candidate_rejected", "name": "The_vission", "reason": "low_confidence"}
+{"timestamp": "2026-12-23T11:27:49.689491+00:00", "event": "candidate_rejected", "name": "Airlock", "reason": "duplicate"}
+{"timestamp": "2026-12-23T11:27:49.689550+00:00", "event": "candidate_rejected", "name": "Colleo", "reason": "low_confidence"}
+{"timestamp": "2026-12-23T11:27:49.689601+00:00", "event": "candidate_rejected", "name": "AI Chicken", "reason": "low_confidence"}
+{"timestamp": "2026-12-23T11:27:49.689648+00:00", "event": "candidate_rejected", "name": "Arena", "reason": "low_confidence"}
+{"timestamp": "2026-12-23T11:27:49.689705+00:00", "event": "candidate_rejected", "name": "Loopibot", "reason": "low_confidence"}
+{"timestamp": "2026-12-23T11:27:49.689748+00:00", "event": "candidate_rejected", "name": "Truediff", "reason": "low_confidence"}
+{"timestamp": "2026-12-23T11:27:49.689793+00:00", "event": "candidate_rejected", "name": "Ampup", "reason": "article_not_product"}
+{"timestamp": "2026-12-23T11:27:49.689840+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-23T11:27:49.689884+00:00", "event": "candidate_rejected", "name": "Engram", "reason": "duplicate"}
+{"timestamp": "2026-12-23T11:27:49.689944+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-23T11:27:49.689989+00:00", "event": "candidate_rejected", "name": "Geteverydaytools", "reason": "low_confidence"}
+{"timestamp": "2026-12-23T11:27:49.690034+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-23T11:27:49.690080+00:00", "event": "candidate_rejected", "name": "AI Assisted Inventory Management", "reason": "low_confidence"}
+{"timestamp": "2026-12-23T11:27:49.690155+00:00", "event": "candidate_rejected", "name": "Execution Tracing for Agents", "reason": "low_confidence"}
+{"timestamp": "2026-12-23T11:27:49.690201+00:00", "event": "candidate_rejected", "name": "Boltex 1.0.7", "reason": "low_confidence"}
+{"timestamp": "2026-12-23T11:27:49.690244+00:00", "event": "candidate_rejected", "name": "Aichesschampionship", "reason": "low_confidence"}
+{"timestamp": "2026-12-23T11:27:49.690303+00:00", "event": "candidate_rejected", "name": "Inferazo", "reason": "low_confidence"}
+{"timestamp": "2026-12-23T11:27:49.690351+00:00", "event": "candidate_rejected", "name": "Syrup AI Kit", "reason": "low_confidence"}
+{"timestamp": "2026-12-23T11:27:49.690407+00:00", "event": "candidate_rejected", "name": "TUI-Test", "reason": "low_confidence"}
+{"timestamp": "2026-12-23T11:27:49.690487+00:00", "event": "candidate_rejected", "name": "Bezier", "reason": "low_confidence"}
+{"timestamp": "2026-12-23T11:27:49.690538+00:00", "event": "candidate_rejected", "name": "ShipCheck by WestLabs", "reason": "low_confidence"}
+{"timestamp": "2026-12-23T11:27:49.690581+00:00", "event": "candidate_rejected", "name": "Chatspanai", "reason": "low_confidence"}
