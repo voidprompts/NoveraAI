@@ -14,9 +14,9 @@
     "state": "deferred"
   },
   "agent-reviews": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-23",
-    "nextReviewAt": "2026-12-23",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-23",
+    "nextReviewAt": "2027-01-22",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -105,9 +105,9 @@
     "state": "deferred"
   },
   "atlas-runa": {
-    "attempts": 2,
-    "lastReviewedAt": "2026-12-09",
-    "nextReviewAt": "2026-12-23",
+    "attempts": 3,
+    "lastReviewedAt": "2026-12-23",
+    "nextReviewAt": "2027-01-22",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
@@ -405,10 +405,10 @@
     "state": "deferred"
   },
   "frontierroles": {
-    "attempts": 2,
-    "lastReviewedAt": "2026-12-09",
-    "nextReviewAt": "2026-12-23",
-    "reason": "official_pages_lack_product_evidence",
+    "attempts": 3,
+    "lastReviewedAt": "2026-12-23",
+    "nextReviewAt": "2027-01-22",
+    "reason": "fetch_or_parse_error:gaierror",
     "state": "deferred"
   },
   "genjutsu-ai": {
@@ -503,9 +503,9 @@
     "state": "deferred"
   },
   "iscited": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-23",
-    "nextReviewAt": "2026-12-23",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-23",
+    "nextReviewAt": "2027-01-22",
     "reason": "official_pages_lack_product_evidence",
     "state": "deferred"
   },
@@ -573,9 +573,9 @@
     "state": "deferred"
   },
   "llm-motion-graphics-benchmark": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-23",
-    "nextReviewAt": "2026-12-23",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-23",
+    "nextReviewAt": "2027-01-22",
     "reason": "product_name_not_verified",
     "state": "deferred"
   },
@@ -684,9 +684,9 @@
     "state": "deferred"
   },
   "orbtile": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-23",
-    "nextReviewAt": "2026-12-23",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-23",
+    "nextReviewAt": "2027-01-22",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -747,9 +747,9 @@
     "state": "deferred"
   },
   "prevo": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-23",
-    "nextReviewAt": "2026-12-23",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-23",
+    "nextReviewAt": "2027-01-22",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
@@ -761,9 +761,9 @@
     "state": "deferred"
   },
   "quady3d": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-23",
-    "nextReviewAt": "2026-12-23",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-23",
+    "nextReviewAt": "2027-01-22",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
@@ -838,9 +838,9 @@
     "state": "deferred"
   },
   "slopguesser": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-23",
-    "nextReviewAt": "2026-12-23",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-23",
+    "nextReviewAt": "2027-01-22",
     "reason": "official_pages_lack_product_evidence",
     "state": "deferred"
   },
@@ -873,9 +873,9 @@
     "state": "deferred"
   },
   "stayleet": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-23",
-    "nextReviewAt": "2026-12-23",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-23",
+    "nextReviewAt": "2027-01-22",
     "reason": "insufficient_official_text",
     "state": "deferred"
   },
@@ -985,9 +985,9 @@
     "state": "deferred"
   },
   "vendiq": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-23",
-    "nextReviewAt": "2026-12-23",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-23",
+    "nextReviewAt": "2027-01-22",
     "reason": "insufficient_official_text",
     "state": "deferred"
   },
@@ -1048,9 +1048,9 @@
     "state": "deferred"
   },
   "wiyomi": {
-    "attempts": 3,
-    "lastReviewedAt": "2026-11-23",
-    "nextReviewAt": "2026-12-23",
+    "attempts": 4,
+    "lastReviewedAt": "2026-12-23",
+    "nextReviewAt": "2027-01-22",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
