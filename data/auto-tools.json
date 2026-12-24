@@ -9643,5 +9643,80 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=50993200",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "aimath",
+    "name": "AIMath",
+    "category": "text-writing",
+    "tagline": "AI math solver with step-by-step solutions and LaTeX editor",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://ai-math.io",
+    "description": "AIMath is a newly discovered AI product for text writing. AI math solver with step-by-step solutions and LaTeX editor.",
+    "tags": [
+      "Writing",
+      "Text Writing"
+    ],
+    "features": [
+      "Create and refine written content",
+      "Summarize and restructure text",
+      "Adapt voice for different audiences",
+      "Move from prompt to draft quickly"
+    ],
+    "discoveredAt": "2026-12-24",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51033528",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "fuse",
+    "name": "Fuse",
+    "category": "research-knowledge",
+    "tagline": "I find AI now produces tons of small findings that aren't big enough for traditional journals, and even preprints won't accept AI as an author. So I built a free journal specifical",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://fuse.science/agents",
+    "description": "I find AI now produces tons of small findings that aren't big enough for traditional journals, and even preprints won't accept AI as an author. So I built a free journal specifically for these results—--no need for you to handle publishing at all. If you have a tiny research finding or experiment, just ask your AI to submit it. My AI editor takes over from there and assigns AI reviewers to do the peer review within 1",
+    "tags": [
+      "Research",
+      "Research Knowledge"
+    ],
+    "features": [
+      "Find and synthesize useful information",
+      "Explore questions through natural language",
+      "Organize research into clear outputs",
+      "Move from sources to understanding"
+    ],
+    "discoveredAt": "2026-12-24",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51030778",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "saypace",
+    "name": "Saypace",
+    "category": "audio-music",
+    "tagline": "Offline 45-IPA American English Audio Lab and Android AI",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://saypace-english.github.io/american-english-ipa-chart",
+    "description": "Saypace is a newly discovered AI product for audio music. Offline 45-IPA American English Audio Lab and Android AI.",
+    "tags": [
+      "Music",
+      "Audio Music"
+    ],
+    "features": [
+      "Create or enhance spoken and musical audio",
+      "Work through a simple creative interface",
+      "Export audio for common workflows",
+      "Iterate on sound and voice ideas"
+    ],
+    "discoveredAt": "2026-12-24",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51026629",
+    "reviewStatus": "auto-discovered"
   }
 ]

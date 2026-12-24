@@ -3553,3 +3553,32 @@
 {"timestamp": "2026-12-23T11:27:49.690487+00:00", "event": "candidate_rejected", "name": "Bezier", "reason": "low_confidence"}
 {"timestamp": "2026-12-23T11:27:49.690538+00:00", "event": "candidate_rejected", "name": "ShipCheck by WestLabs", "reason": "low_confidence"}
 {"timestamp": "2026-12-23T11:27:49.690581+00:00", "event": "candidate_rejected", "name": "Chatspanai", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.286410+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 28}
+{"timestamp": "2026-12-24T11:27:09.289242+00:00", "event": "candidate_rejected", "name": "Offloop", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.289376+00:00", "event": "candidate_rejected", "name": "SkinGenerator", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.289600+00:00", "event": "candidate_rejected", "name": "Listen Notes Claude Plugin", "reason": "duplicate"}
+{"timestamp": "2026-12-24T11:27:09.289715+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.289821+00:00", "event": "candidate_rejected", "name": "Huggingface", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.289923+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.290048+00:00", "event": "candidate_rejected", "name": "Share Your AI Projects", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.290173+00:00", "event": "candidate_rejected", "name": "CalcMint", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.290274+00:00", "event": "candidate_rejected", "name": "Provider Usage", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.290521+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-24T11:27:09.290628+00:00", "event": "candidate_rejected", "name": "SNSHero", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.290735+00:00", "event": "candidate_rejected", "name": "AI Content Studio", "reason": "duplicate"}
+{"timestamp": "2026-12-24T11:27:09.290936+00:00", "event": "candidate_rejected", "name": "Ai Model Frontier", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.291040+00:00", "event": "candidate_rejected", "name": "Sumo", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.291156+00:00", "event": "candidate_rejected", "name": "Tillpad", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.291320+00:00", "event": "candidate_rejected", "name": "CatBox", "reason": "duplicate"}
+{"timestamp": "2026-12-24T11:27:09.291421+00:00", "event": "candidate_rejected", "name": "Adriankrebs", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.291521+00:00", "event": "candidate_rejected", "name": "StillSafe", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.291617+00:00", "event": "candidate_rejected", "name": "Z0", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.291733+00:00", "event": "candidate_rejected", "name": "Singularityrecord", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.291864+00:00", "event": "candidate_rejected", "name": "PhantomEnvironments", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.291987+00:00", "event": "candidate_rejected", "name": "Socketindex", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.292085+00:00", "event": "candidate_rejected", "name": "TokenMire", "reason": "low_confidence"}
+{"timestamp": "2026-12-24T11:27:09.292211+00:00", "event": "candidate_rejected", "name": "Freefall for Windows", "reason": "duplicate"}
+{"timestamp": "2026-12-24T11:27:09.292314+00:00", "event": "candidate_rejected", "name": "FateDial BaZi MCP Server", "reason": "duplicate"}
+{"timestamp": "2026-12-24T11:27:09.300424+00:00", "event": "tool_staged_for_review", "slug": "aimath", "category": "text-writing", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-24T11:27:09.300492+00:00", "event": "tool_staged_for_review", "slug": "fuse", "category": "research-knowledge", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-24T11:27:09.300535+00:00", "event": "tool_staged_for_review", "slug": "saypace", "category": "audio-music", "source": "Hacker News — Show HN AI"}
