@@ -9718,5 +9718,30 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=51026629",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "ravens",
+    "name": "Ravens",
+    "category": "productivity-automation",
+    "tagline": "Start a task in one AI, pick it up in another",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://ravens.run",
+    "description": "I built ravens.run because I kept switching between Claude Code, Codex, Antigravity, and sometimes Muse. It makes it easy for an AI to send information about what you're working on to ravens.run, which can then be picked up by a different AI elsewhere (\"send a raven\", \"run raven 4\"). You can also use it without signing in at all by telling an AI something like: Read https://ravens.run/try and send a test raven with a",
+    "tags": [
+      "Developer",
+      "Productivity Automation"
+    ],
+    "features": [
+      "Reduce repetitive manual work",
+      "Connect tasks into clear workflows",
+      "Organize information and priorities",
+      "Save time across everyday operations"
+    ],
+    "discoveredAt": "2026-12-25",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51047293",
+    "reviewStatus": "auto-discovered"
   }
 ]

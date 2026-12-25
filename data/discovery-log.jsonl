@@ -3582,3 +3582,32 @@
 {"timestamp": "2026-12-24T11:27:09.300424+00:00", "event": "tool_staged_for_review", "slug": "aimath", "category": "text-writing", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-24T11:27:09.300492+00:00", "event": "tool_staged_for_review", "slug": "fuse", "category": "research-knowledge", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-24T11:27:09.300535+00:00", "event": "tool_staged_for_review", "slug": "saypace", "category": "audio-music", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-25T11:30:04.038553+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 28}
+{"timestamp": "2026-12-25T11:30:04.041462+00:00", "event": "candidate_rejected", "name": "Quarry", "reason": "duplicate"}
+{"timestamp": "2026-12-25T11:30:04.041601+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.041708+00:00", "event": "candidate_rejected", "name": "YOLO-AI", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.041815+00:00", "event": "candidate_rejected", "name": "Read what AI said about a company you know", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.041915+00:00", "event": "candidate_rejected", "name": "Eim1Verse", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.042013+00:00", "event": "candidate_rejected", "name": "Hissingkitty", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.042124+00:00", "event": "candidate_rejected", "name": "Whyaiisbad", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.042244+00:00", "event": "candidate_rejected", "name": "Mycelium Network for AI Agents", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.042364+00:00", "event": "candidate_rejected", "name": "Tokengobbler", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.042462+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-25T11:30:04.042561+00:00", "event": "candidate_rejected", "name": "Forge Node", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.042663+00:00", "event": "candidate_rejected", "name": "Freefall for Windows", "reason": "duplicate"}
+{"timestamp": "2026-12-25T11:30:04.043478+00:00", "event": "candidate_rejected", "name": "OpenNöe", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.043595+00:00", "event": "candidate_rejected", "name": "Shredproof", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.043707+00:00", "event": "candidate_rejected", "name": "Offloop", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.043804+00:00", "event": "candidate_rejected", "name": "SkinGenerator", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.043904+00:00", "event": "candidate_rejected", "name": "Listen Notes Claude Plugin", "reason": "duplicate"}
+{"timestamp": "2026-12-25T11:30:04.044002+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.044096+00:00", "event": "candidate_rejected", "name": "Huggingface", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.044189+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.044325+00:00", "event": "candidate_rejected", "name": "Share Your AI Projects", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.044443+00:00", "event": "candidate_rejected", "name": "CalcMint", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.044542+00:00", "event": "candidate_rejected", "name": "Provider Usage", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.044640+00:00", "event": "candidate_rejected", "name": "AIMath", "reason": "duplicate"}
+{"timestamp": "2026-12-25T11:30:04.044736+00:00", "event": "candidate_rejected", "name": "SNSHero", "reason": "low_confidence"}
+{"timestamp": "2026-12-25T11:30:04.044834+00:00", "event": "candidate_rejected", "name": "AI Content Studio", "reason": "duplicate"}
+{"timestamp": "2026-12-25T11:30:04.044956+00:00", "event": "candidate_rejected", "name": "Fuse", "reason": "duplicate"}
+{"timestamp": "2026-12-25T11:30:04.052659+00:00", "event": "tool_staged_for_review", "slug": "ravens", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
