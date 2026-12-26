@@ -3611,3 +3611,24 @@
 {"timestamp": "2026-12-25T11:30:04.044834+00:00", "event": "candidate_rejected", "name": "AI Content Studio", "reason": "duplicate"}
 {"timestamp": "2026-12-25T11:30:04.044956+00:00", "event": "candidate_rejected", "name": "Fuse", "reason": "duplicate"}
 {"timestamp": "2026-12-25T11:30:04.052659+00:00", "event": "tool_staged_for_review", "slug": "ravens", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-26T10:57:27.705844+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 20}
+{"timestamp": "2026-12-26T10:57:27.708781+00:00", "event": "candidate_rejected", "name": "Gigbot", "reason": "low_confidence"}
+{"timestamp": "2026-12-26T10:57:27.708937+00:00", "event": "candidate_rejected", "name": "Airgap", "reason": "low_confidence"}
+{"timestamp": "2026-12-26T10:57:27.709056+00:00", "event": "candidate_rejected", "name": "AI Crew Room", "reason": "low_confidence"}
+{"timestamp": "2026-12-26T10:57:27.709173+00:00", "event": "candidate_rejected", "name": "Rickshawbench", "reason": "low_confidence"}
+{"timestamp": "2026-12-26T10:57:27.709327+00:00", "event": "candidate_rejected", "name": "Atlas", "reason": "low_confidence"}
+{"timestamp": "2026-12-26T10:57:27.709431+00:00", "event": "candidate_rejected", "name": "Aiselfsvgs", "reason": "low_confidence"}
+{"timestamp": "2026-12-26T10:57:27.709531+00:00", "event": "candidate_rejected", "name": "Clothes Swap", "reason": "low_confidence"}
+{"timestamp": "2026-12-26T10:57:27.709629+00:00", "event": "candidate_rejected", "name": "Rustinrust", "reason": "low_confidence"}
+{"timestamp": "2026-12-26T10:57:27.709985+00:00", "event": "candidate_rejected", "name": "Mobaide", "reason": "duplicate"}
+{"timestamp": "2026-12-26T10:57:27.710101+00:00", "event": "candidate_rejected", "name": "AgentVitrina", "reason": "low_confidence"}
+{"timestamp": "2026-12-26T10:57:27.710229+00:00", "event": "candidate_rejected", "name": "Ephem", "reason": "low_confidence"}
+{"timestamp": "2026-12-26T10:57:27.710357+00:00", "event": "candidate_rejected", "name": "Ravens", "reason": "duplicate"}
+{"timestamp": "2026-12-26T10:57:27.710465+00:00", "event": "candidate_rejected", "name": "Quarry", "reason": "duplicate"}
+{"timestamp": "2026-12-26T10:57:27.710592+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-26T10:57:27.710696+00:00", "event": "candidate_rejected", "name": "YOLO-AI", "reason": "low_confidence"}
+{"timestamp": "2026-12-26T10:57:27.710812+00:00", "event": "candidate_rejected", "name": "Read what AI said about a company you know", "reason": "low_confidence"}
+{"timestamp": "2026-12-26T10:57:27.710909+00:00", "event": "candidate_rejected", "name": "Eim1Verse", "reason": "low_confidence"}
+{"timestamp": "2026-12-26T10:57:27.711005+00:00", "event": "candidate_rejected", "name": "Hissingkitty", "reason": "low_confidence"}
+{"timestamp": "2026-12-26T10:57:27.711116+00:00", "event": "candidate_rejected", "name": "Whyaiisbad", "reason": "low_confidence"}
+{"timestamp": "2026-12-26T10:57:27.719458+00:00", "event": "tool_staged_for_review", "slug": "aprompt", "category": "image-generation", "source": "Hacker News — Show HN AI"}

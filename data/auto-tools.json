@@ -9743,5 +9743,30 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=51047293",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "aprompt",
+    "name": "APrompt",
+    "category": "image-generation",
+    "tagline": "500 free AI photo prompts for Gemini and ChatGPT",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://aprompt.org",
+    "description": "APrompt is a newly discovered AI product for image generation. 500 free AI photo prompts for Gemini and ChatGPT.",
+    "tags": [
+      "Images",
+      "Image Generation"
+    ],
+    "features": [
+      "Generate visual concepts from prompts",
+      "Explore style and composition options",
+      "Create reusable creative assets",
+      "Iterate on visual directions quickly"
+    ],
+    "discoveredAt": "2026-12-26",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51049377",
+    "reviewStatus": "auto-discovered"
   }
 ]
