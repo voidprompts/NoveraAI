@@ -3632,3 +3632,23 @@
 {"timestamp": "2026-12-26T10:57:27.711005+00:00", "event": "candidate_rejected", "name": "Hissingkitty", "reason": "low_confidence"}
 {"timestamp": "2026-12-26T10:57:27.711116+00:00", "event": "candidate_rejected", "name": "Whyaiisbad", "reason": "low_confidence"}
 {"timestamp": "2026-12-26T10:57:27.719458+00:00", "event": "tool_staged_for_review", "slug": "aprompt", "category": "image-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-27T11:08:39.283621+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 19}
+{"timestamp": "2026-12-27T11:08:39.285292+00:00", "event": "candidate_rejected", "name": "Rajeev", "reason": "low_confidence"}
+{"timestamp": "2026-12-27T11:08:39.285538+00:00", "event": "candidate_rejected", "name": "PRBurn", "reason": "low_confidence"}
+{"timestamp": "2026-12-27T11:08:39.285601+00:00", "event": "candidate_rejected", "name": "Coevon", "reason": "duplicate"}
+{"timestamp": "2026-12-27T11:08:39.285646+00:00", "event": "candidate_rejected", "name": "Buncha.ai", "reason": "low_confidence"}
+{"timestamp": "2026-12-27T11:08:39.285690+00:00", "event": "candidate_rejected", "name": "Kite", "reason": "low_confidence"}
+{"timestamp": "2026-12-27T11:08:39.285744+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-27T11:08:39.285787+00:00", "event": "candidate_rejected", "name": "Every Sign Counts", "reason": "low_confidence"}
+{"timestamp": "2026-12-27T11:08:39.285840+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-27T11:08:39.285881+00:00", "event": "candidate_rejected", "name": "RedactZero", "reason": "low_confidence"}
+{"timestamp": "2026-12-27T11:08:39.285923+00:00", "event": "candidate_rejected", "name": "ABS Core", "reason": "low_confidence"}
+{"timestamp": "2026-12-27T11:08:39.285977+00:00", "event": "candidate_rejected", "name": "Aiclippingtool", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-27T11:08:39.286021+00:00", "event": "candidate_rejected", "name": "402guard-SDK (MIT)", "reason": "low_confidence"}
+{"timestamp": "2026-12-27T11:08:39.286061+00:00", "event": "candidate_rejected", "name": "Gigbot", "reason": "low_confidence"}
+{"timestamp": "2026-12-27T11:08:39.286100+00:00", "event": "candidate_rejected", "name": "Airgap", "reason": "low_confidence"}
+{"timestamp": "2026-12-27T11:08:39.286142+00:00", "event": "candidate_rejected", "name": "AI Crew Room", "reason": "low_confidence"}
+{"timestamp": "2026-12-27T11:08:39.286182+00:00", "event": "candidate_rejected", "name": "Rickshawbench", "reason": "low_confidence"}
+{"timestamp": "2026-12-27T11:08:39.286230+00:00", "event": "candidate_rejected", "name": "Atlas", "reason": "low_confidence"}
+{"timestamp": "2026-12-27T11:08:39.290950+00:00", "event": "tool_staged_for_review", "slug": "codepen", "category": "image-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-27T11:08:39.290979+00:00", "event": "tool_staged_for_review", "slug": "deeptrainer", "category": "research-knowledge", "source": "Hacker News — Show HN AI"}

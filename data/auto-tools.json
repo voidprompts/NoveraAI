@@ -9768,5 +9768,56 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=51049377",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "codepen",
+    "name": "Codepen",
+    "category": "image-generation",
+    "tagline": "Room builder / sloppy game engine / template repository to build similar stuff (all gotchas so far documented in AGENTS.md): https://github.com/guiprav2/tsukuru Music made by Claud",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://codepen.io/editor/guiprav2/pen/01a2b5e9-d689-7318-9e5f-e03dd7c19011",
+    "description": "Room builder / sloppy game engine / template repository to build similar stuff (all gotchas so far documented in AGENTS.md): https://github.com/guiprav2/tsukuru Music made by Claude Code with Sin: https://sin-music.netlify.app/ Development platform: https://www.webfoundry.app/ --- Since time immemorial I've wanted to make my own video-games. I could code all sorts of game engines complex enough for the projects I aim",
+    "tags": [
+      "Video",
+      "Music",
+      "Developer"
+    ],
+    "features": [
+      "Generate visual concepts from prompts",
+      "Explore style and composition options",
+      "Create reusable creative assets",
+      "Iterate on visual directions quickly"
+    ],
+    "discoveredAt": "2026-12-27",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51071418",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "deeptrainer",
+    "name": "DeepTrainer",
+    "category": "research-knowledge",
+    "tagline": "An open-source framework for experimental AI research",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://deeptrainer.com",
+    "description": "DeepTrainer is a newly discovered AI product for research knowledge. An open-source framework for experimental AI research.",
+    "tags": [
+      "Research",
+      "Research Knowledge"
+    ],
+    "features": [
+      "Find and synthesize useful information",
+      "Explore questions through natural language",
+      "Organize research into clear outputs",
+      "Move from sources to understanding"
+    ],
+    "discoveredAt": "2026-12-27",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51071341",
+    "reviewStatus": "auto-discovered"
   }
 ]
