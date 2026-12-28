@@ -147,10 +147,10 @@
     "state": "deferred"
   },
   "bitroad": {
-    "attempts": 4,
-    "lastReviewedAt": "2026-11-27",
-    "nextReviewAt": "2026-12-27",
-    "reason": "fewer_than_three_product_specific_capabilities",
+    "attempts": 5,
+    "lastReviewedAt": "2026-12-28",
+    "nextReviewAt": "2027-01-27",
+    "reason": "fetch_or_parse_error:HTTPError",
     "state": "deferred"
   },
   "bitty": {
@@ -168,9 +168,9 @@
     "state": "deferred"
   },
   "blog": {
-    "attempts": 4,
-    "lastReviewedAt": "2026-11-27",
-    "nextReviewAt": "2026-12-27",
+    "attempts": 5,
+    "lastReviewedAt": "2026-12-28",
+    "nextReviewAt": "2027-01-27",
     "reason": "ambiguous_category",
     "state": "deferred"
   },
@@ -419,9 +419,9 @@
     "state": "deferred"
   },
   "geoprompttracker": {
-    "attempts": 4,
-    "lastReviewedAt": "2026-11-27",
-    "nextReviewAt": "2026-12-27",
+    "attempts": 5,
+    "lastReviewedAt": "2026-12-28",
+    "nextReviewAt": "2027-01-27",
     "reason": "official_pages_lack_product_evidence",
     "state": "deferred"
   },
@@ -496,9 +496,9 @@
     "state": "deferred"
   },
   "imageaicraft": {
-    "attempts": 4,
-    "lastReviewedAt": "2026-11-27",
-    "nextReviewAt": "2026-12-27",
+    "attempts": 5,
+    "lastReviewedAt": "2026-12-28",
+    "nextReviewAt": "2027-01-27",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -545,9 +545,9 @@
     "state": "deferred"
   },
   "kuvu": {
-    "attempts": 4,
-    "lastReviewedAt": "2026-11-27",
-    "nextReviewAt": "2026-12-27",
+    "attempts": 5,
+    "lastReviewedAt": "2026-12-28",
+    "nextReviewAt": "2027-01-27",
     "reason": "official_pages_lack_product_evidence",
     "state": "deferred"
   },
@@ -559,9 +559,9 @@
     "state": "deferred"
   },
   "legion": {
-    "attempts": 4,
-    "lastReviewedAt": "2026-11-27",
-    "nextReviewAt": "2026-12-27",
+    "attempts": 5,
+    "lastReviewedAt": "2026-12-28",
+    "nextReviewAt": "2027-01-27",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -691,9 +691,9 @@
     "state": "deferred"
   },
   "papiers": {
-    "attempts": 4,
-    "lastReviewedAt": "2026-11-27",
-    "nextReviewAt": "2026-12-27",
+    "attempts": 5,
+    "lastReviewedAt": "2026-12-28",
+    "nextReviewAt": "2027-01-27",
     "reason": "insufficient_official_text",
     "state": "deferred"
   },
@@ -831,9 +831,9 @@
     "state": "deferred"
   },
   "sharpniq": {
-    "attempts": 4,
-    "lastReviewedAt": "2026-11-27",
-    "nextReviewAt": "2026-12-27",
+    "attempts": 5,
+    "lastReviewedAt": "2026-12-28",
+    "nextReviewAt": "2027-01-27",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
@@ -845,9 +845,9 @@
     "state": "deferred"
   },
   "socratix": {
-    "attempts": 4,
-    "lastReviewedAt": "2026-11-27",
-    "nextReviewAt": "2026-12-27",
+    "attempts": 5,
+    "lastReviewedAt": "2026-12-28",
+    "nextReviewAt": "2027-01-27",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
@@ -915,9 +915,9 @@
     "state": "deferred"
   },
   "tattoopreview-ai": {
-    "attempts": 4,
-    "lastReviewedAt": "2026-11-27",
-    "nextReviewAt": "2026-12-27",
+    "attempts": 5,
+    "lastReviewedAt": "2026-12-28",
+    "nextReviewAt": "2027-01-27",
     "reason": "official_pages_lack_explicit_ai_evidence",
     "state": "deferred"
   },
@@ -978,9 +978,9 @@
     "state": "deferred"
   },
   "usero": {
-    "attempts": 4,
-    "lastReviewedAt": "2026-11-27",
-    "nextReviewAt": "2026-12-27",
+    "attempts": 5,
+    "lastReviewedAt": "2026-12-28",
+    "nextReviewAt": "2027-01-27",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
@@ -992,9 +992,9 @@
     "state": "deferred"
   },
   "viaduct": {
-    "attempts": 4,
-    "lastReviewedAt": "2026-11-27",
-    "nextReviewAt": "2026-12-27",
+    "attempts": 5,
+    "lastReviewedAt": "2026-12-28",
+    "nextReviewAt": "2027-01-27",
     "reason": "fewer_than_three_product_specific_capabilities",
     "state": "deferred"
   },
