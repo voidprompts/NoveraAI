@@ -9819,5 +9819,79 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=51071341",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "charter",
+    "name": "Charter",
+    "category": "data-analytics",
+    "tagline": "open-source AI agents builder, alternative to Dify",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://charterhq.io",
+    "description": "Charter, an open-source platform for building AI agents. When I first started working with agents, I often lost track of the context, especially when dealing with several parallel projects. So that’s what I built around. You can describe the task by voice or text, and the builder drafts the agent. It lives in git, with its own config, versions, and tests, and runs as a service. Every new agent starts in a shadow mode",
+    "tags": [
+      "Voice",
+      "Data Analytics"
+    ],
+    "features": [
+      "Ask natural-language questions of data",
+      "Find patterns and useful signals",
+      "Create clear charts and summaries",
+      "Share insights with a wider team"
+    ],
+    "discoveredAt": "2026-12-28",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51086381",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "study1central",
+    "name": "Study1Central",
+    "category": "education-learning",
+    "tagline": "Offline-first study workspace (BYOK AI or Ollama)",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://study1central.pages.dev",
+    "description": "Study1Central is a newly discovered AI product for education learning. Offline-first study workspace (BYOK AI or Ollama).",
+    "tags": [
+      "Education",
+      "Education Learning"
+    ],
+    "features": [
+      "Create guided learning experiences",
+      "Personalize practice and explanations",
+      "Support educators and learners",
+      "Turn material into study activities"
+    ],
+    "discoveredAt": "2026-12-28",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51080183",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "orso",
+    "name": "Orso",
+    "category": "coding-development",
+    "tagline": "open-source Mac app that turns a GitHub repo to an CMS with AI",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://projectorso.cc",
+    "description": "Orso is a newly discovered AI product for coding development. open-source Mac app that turns a GitHub repo to an CMS with AI.",
+    "tags": [
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-28",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51073186",
+    "reviewStatus": "auto-discovered"
   }
 ]
