@@ -9893,5 +9893,131 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=51073186",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "delivrie",
+    "name": "Delivrie",
+    "category": "productivity-automation",
+    "tagline": "email API with spending limits and approvals for AI agents",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://delivrie.io/docs/mcp",
+    "description": "Delivrie is a newly discovered AI product for productivity automation. email API with spending limits and approvals for AI agents.",
+    "tags": [
+      "Automation",
+      "Productivity",
+      "Productivity Automation"
+    ],
+    "features": [
+      "Reduce repetitive manual work",
+      "Connect tasks into clear workflows",
+      "Organize information and priorities",
+      "Save time across everyday operations"
+    ],
+    "discoveredAt": "2026-12-29",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51101346",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "youtube",
+    "name": "Youtube",
+    "category": "video-generation",
+    "tagline": "Full 5v5 Games Trained Agent [video]",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://www.youtube.com/watch",
+    "description": "Based on this custom method: https://miscellaneousstuff.github.io/2026/11/13/superhuman-l... . Project aims to achieve superhuman League of Legends AI (racing Elon and others :P), on modest compute.",
+    "tags": [
+      "Video Generation"
+    ],
+    "features": [
+      "Create video concepts with AI assistance",
+      "Speed up editing and production",
+      "Repurpose content for new formats",
+      "Build shareable visual stories"
+    ],
+    "discoveredAt": "2026-12-29",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51095107",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "kivwick",
+    "name": "Kivwick",
+    "category": "productivity-automation",
+    "tagline": "Floating AI desktop assistant for Windows",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://kivwick.in",
+    "description": "Kivwick is a newly discovered AI product for productivity automation. Floating AI desktop assistant for Windows.",
+    "tags": [
+      "Automation",
+      "Productivity",
+      "Productivity Automation"
+    ],
+    "features": [
+      "Reduce repetitive manual work",
+      "Connect tasks into clear workflows",
+      "Organize information and priorities",
+      "Save time across everyday operations"
+    ],
+    "discoveredAt": "2026-12-29",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51091520",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "lanzaudio",
+    "name": "LanzAudio",
+    "category": "audio-music",
+    "tagline": "Free AI-narrated history, classics and sleep stories",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://lanzaudio.app/library",
+    "description": "LanzAudio is a newly discovered AI product for audio music. Free AI-narrated history, classics and sleep stories.",
+    "tags": [
+      "Music",
+      "Audio Music"
+    ],
+    "features": [
+      "Create or enhance spoken and musical audio",
+      "Work through a simple creative interface",
+      "Export audio for common workflows",
+      "Iterate on sound and voice ideas"
+    ],
+    "discoveredAt": "2026-12-29",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51088907",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "flights",
+    "name": "Flights",
+    "category": "customer-support",
+    "tagline": "Hi HN! i'm an aviation geek, but MSFS unfortunately doesn't run on my machine, so I made a lite-version of it in the browser :) functional MCAS, TCAS, live flight tracking and weat",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://flights.iskan.ai",
+    "description": "Flights is a newly discovered AI product for customer support. Hi HN! i'm an aviation geek, but MSFS unfortunately doesn't run on my machine, so I made a lite-version of it in the browser :) functional MCAS, TCAS, live flight tracking and weather, autopilot and alarm systems and fly.",
+    "tags": [
+      "Customer support",
+      "Customer Support"
+    ],
+    "features": [
+      "Answer common customer questions",
+      "Assist human support workflows",
+      "Organize and route conversations",
+      "Improve service response time"
+    ],
+    "discoveredAt": "2026-12-29",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51087312",
+    "reviewStatus": "auto-discovered"
   }
 ]

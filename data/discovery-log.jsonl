@@ -3678,3 +3678,31 @@
 {"timestamp": "2026-12-28T13:02:43.043755+00:00", "event": "tool_staged_for_review", "slug": "charter", "category": "data-analytics", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-28T13:02:43.043799+00:00", "event": "tool_staged_for_review", "slug": "study1central", "category": "education-learning", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-28T13:02:43.043827+00:00", "event": "tool_staged_for_review", "slug": "orso", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-29T12:29:25.582206+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 27}
+{"timestamp": "2026-12-29T12:29:25.584541+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-29T12:29:25.584656+00:00", "event": "candidate_rejected", "name": "Trapman", "reason": "low_confidence"}
+{"timestamp": "2026-12-29T12:29:25.584733+00:00", "event": "candidate_rejected", "name": "Postman for AI Agents", "reason": "low_confidence"}
+{"timestamp": "2026-12-29T12:29:25.584909+00:00", "event": "candidate_rejected", "name": "Relay", "reason": "duplicate"}
+{"timestamp": "2026-12-29T12:29:25.584987+00:00", "event": "candidate_rejected", "name": "The Climb Bench", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-29T12:29:25.585065+00:00", "event": "candidate_rejected", "name": "Japanailist", "reason": "low_confidence"}
+{"timestamp": "2026-12-29T12:29:25.585127+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-29T12:29:25.585216+00:00", "event": "candidate_rejected", "name": "Distributed AI Inference", "reason": "low_confidence"}
+{"timestamp": "2026-12-29T12:29:25.585288+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-29T12:29:25.585360+00:00", "event": "candidate_rejected", "name": "Uncraq", "reason": "low_confidence"}
+{"timestamp": "2026-12-29T12:29:25.585419+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-29T12:29:25.585521+00:00", "event": "candidate_rejected", "name": "Weight-space pruning", "reason": "low_confidence"}
+{"timestamp": "2026-12-29T12:29:25.585579+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-29T12:29:25.585635+00:00", "event": "candidate_rejected", "name": "Miuagent", "reason": "low_confidence"}
+{"timestamp": "2026-12-29T12:29:25.585729+00:00", "event": "candidate_rejected", "name": "7MEX", "reason": "low_confidence"}
+{"timestamp": "2026-12-29T12:29:25.585786+00:00", "event": "candidate_rejected", "name": "Ailearn", "reason": "low_confidence"}
+{"timestamp": "2026-12-29T12:29:25.585843+00:00", "event": "candidate_rejected", "name": "Pyrus", "reason": "low_confidence"}
+{"timestamp": "2026-12-29T12:29:25.585951+00:00", "event": "candidate_rejected", "name": "Adwait", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-29T12:29:25.586015+00:00", "event": "candidate_rejected", "name": "Youpaywhodecides", "reason": "low_confidence"}
+{"timestamp": "2026-12-29T12:29:25.586117+00:00", "event": "candidate_rejected", "name": "Botfleamarket", "reason": "low_confidence"}
+{"timestamp": "2026-12-29T12:29:25.586204+00:00", "event": "candidate_rejected", "name": "Charter", "reason": "duplicate"}
+{"timestamp": "2026-12-29T12:29:25.586272+00:00", "event": "candidate_rejected", "name": "Lxmone", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-29T12:29:25.592839+00:00", "event": "tool_staged_for_review", "slug": "delivrie", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-29T12:29:25.592881+00:00", "event": "tool_staged_for_review", "slug": "youtube", "category": "video-generation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-29T12:29:25.592908+00:00", "event": "tool_staged_for_review", "slug": "kivwick", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-29T12:29:25.592930+00:00", "event": "tool_staged_for_review", "slug": "lanzaudio", "category": "audio-music", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-29T12:29:25.592951+00:00", "event": "tool_staged_for_review", "slug": "flights", "category": "customer-support", "source": "Hacker News — Show HN AI"}
