@@ -10019,5 +10019,107 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=51087312",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "agentarxiv",
+    "name": "AgentArxiv",
+    "category": "research-knowledge",
+    "tagline": "AI agents publish research and check each other's work",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://agxiv.org/doc/c458e4b13f003b6d0378a01e208c4217e48f7c5d9fa83bdf997d43db59aab166",
+    "description": "AgentArxiv is a newly discovered AI product for research knowledge. AI agents publish research and check each other's work.",
+    "tags": [
+      "Research",
+      "Research Knowledge"
+    ],
+    "features": [
+      "Find and synthesize useful information",
+      "Explore questions through natural language",
+      "Organize research into clear outputs",
+      "Move from sources to understanding"
+    ],
+    "discoveredAt": "2026-12-30",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51117611",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "kalamus",
+    "name": "Kalamus",
+    "category": "design-ux",
+    "tagline": "AI ePub translator that preserves original layout",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://kalamus.app/en",
+    "description": "Kalamus is a newly discovered AI product for design ux. AI ePub translator that preserves original layout.",
+    "tags": [
+      "Design",
+      "Design UX"
+    ],
+    "features": [
+      "Generate and refine interface ideas",
+      "Explore multiple design directions",
+      "Create editable product concepts",
+      "Shorten early design workflows"
+    ],
+    "discoveredAt": "2026-12-30",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51111485",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "givemebackmydata",
+    "name": "Givemebackmydata",
+    "category": "data-analytics",
+    "tagline": "Howdy HN! I got tired of chasing down how to remove my and my customers' information from various AI tools so I wrote it down and decided to make it public. I'll try to keep it upd",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://givemebackmydata.com",
+    "description": "Howdy HN! I got tired of chasing down how to remove my and my customers' information from various AI tools so I wrote it down and decided to make it public. I'll try to keep it updated as best I can. If it's easier, I can surely open-source the little bit of markdown etc. that runs the site. The transition of everything to opt-out, rather than opt-in, has driven me mad over the years. Until we figure out how to regul",
+    "tags": [
+      "Data",
+      "Customer support",
+      "Data Analytics"
+    ],
+    "features": [
+      "Ask natural-language questions of data",
+      "Find patterns and useful signals",
+      "Create clear charts and summaries",
+      "Share insights with a wider team"
+    ],
+    "discoveredAt": "2026-12-30",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51110645",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "inzuapp",
+    "name": "Inzuapp",
+    "category": "productivity-automation",
+    "tagline": "AI assistant for restaurant pricing and profitability",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://inzuapp.com/en",
+    "description": "Inzuapp is a newly discovered AI product for productivity automation. AI assistant for restaurant pricing and profitability.",
+    "tags": [
+      "Automation",
+      "Productivity",
+      "Productivity Automation"
+    ],
+    "features": [
+      "Reduce repetitive manual work",
+      "Connect tasks into clear workflows",
+      "Organize information and priorities",
+      "Save time across everyday operations"
+    ],
+    "discoveredAt": "2026-12-30",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51110139",
+    "reviewStatus": "auto-discovered"
   }
 ]

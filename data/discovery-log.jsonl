@@ -3706,3 +3706,34 @@
 {"timestamp": "2026-12-29T12:29:25.592908+00:00", "event": "tool_staged_for_review", "slug": "kivwick", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-29T12:29:25.592930+00:00", "event": "tool_staged_for_review", "slug": "lanzaudio", "category": "audio-music", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-29T12:29:25.592951+00:00", "event": "tool_staged_for_review", "slug": "flights", "category": "customer-support", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-30T11:51:24.582298+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 30}
+{"timestamp": "2026-12-30T11:51:24.584975+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-30T11:51:24.585107+00:00", "event": "candidate_rejected", "name": "Bittorrented", "reason": "generic_fallback_description"}
+{"timestamp": "2026-12-30T11:51:24.585203+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-30T11:51:24.585297+00:00", "event": "candidate_rejected", "name": "GPU Pipeline", "reason": "low_confidence"}
+{"timestamp": "2026-12-30T11:51:24.585389+00:00", "event": "candidate_rejected", "name": "Fincept", "reason": "duplicate"}
+{"timestamp": "2026-12-30T11:51:24.585463+00:00", "event": "candidate_rejected", "name": "Wikis.ai", "reason": "low_confidence"}
+{"timestamp": "2026-12-30T11:51:24.585538+00:00", "event": "candidate_rejected", "name": "PulseAgent AX Audit", "reason": "low_confidence"}
+{"timestamp": "2026-12-30T11:51:24.585609+00:00", "event": "candidate_rejected", "name": "Ru-skydive", "reason": "low_confidence"}
+{"timestamp": "2026-12-30T11:51:24.585683+00:00", "event": "candidate_rejected", "name": "OpenFigma MCP", "reason": "duplicate"}
+{"timestamp": "2026-12-30T11:51:24.585758+00:00", "event": "candidate_rejected", "name": "CursorMesh", "reason": "low_confidence"}
+{"timestamp": "2026-12-30T11:51:24.586002+00:00", "event": "candidate_rejected", "name": "AegisAgent", "reason": "low_confidence"}
+{"timestamp": "2026-12-30T11:51:24.586101+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-30T11:51:24.586175+00:00", "event": "candidate_rejected", "name": "Ixway", "reason": "duplicate"}
+{"timestamp": "2026-12-30T11:51:24.586256+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2026-12-30T11:51:24.586330+00:00", "event": "candidate_rejected", "name": "Aperture", "reason": "low_confidence"}
+{"timestamp": "2026-12-30T11:51:24.586426+00:00", "event": "candidate_rejected", "name": "An AI plays the wizard in Wizard of Oz UX prototyping", "reason": "non_product_title"}
+{"timestamp": "2026-12-30T11:51:24.586498+00:00", "event": "candidate_rejected", "name": "Policy Feed", "reason": "low_confidence"}
+{"timestamp": "2026-12-30T11:51:24.586567+00:00", "event": "candidate_rejected", "name": "Agentnativeregistry", "reason": "low_confidence"}
+{"timestamp": "2026-12-30T11:51:24.586646+00:00", "event": "candidate_rejected", "name": "GridCheck", "reason": "low_confidence"}
+{"timestamp": "2026-12-30T11:51:24.586715+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-30T11:51:24.586800+00:00", "event": "candidate_rejected", "name": "NyoCoder", "reason": "duplicate"}
+{"timestamp": "2026-12-30T11:51:24.586869+00:00", "event": "candidate_rejected", "name": "RedactLatch", "reason": "low_confidence"}
+{"timestamp": "2026-12-30T11:51:24.586943+00:00", "event": "candidate_rejected", "name": "Yamori", "reason": "outside_directory_scope"}
+{"timestamp": "2026-12-30T11:51:24.587013+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2026-12-30T11:51:24.587083+00:00", "event": "candidate_rejected", "name": "Airtight", "reason": "duplicate"}
+{"timestamp": "2026-12-30T11:51:24.587153+00:00", "event": "candidate_rejected", "name": "Soltraya", "reason": "low_confidence"}
+{"timestamp": "2026-12-30T11:51:24.594415+00:00", "event": "tool_staged_for_review", "slug": "agentarxiv", "category": "research-knowledge", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-30T11:51:24.594465+00:00", "event": "tool_staged_for_review", "slug": "kalamus", "category": "design-ux", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-30T11:51:24.594489+00:00", "event": "tool_staged_for_review", "slug": "givemebackmydata", "category": "data-analytics", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2026-12-30T11:51:24.594510+00:00", "event": "tool_staged_for_review", "slug": "inzuapp", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
