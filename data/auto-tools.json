@@ -10121,5 +10121,54 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=51110139",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "repobankroll",
+    "name": "Repobankroll",
+    "category": "coding-development",
+    "tagline": "Software value is now token value. So it only makes sense to estimate what the most popular repos had their authors drop on them in token costs. If you scan a repo where you know y",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://repobankroll.com",
+    "description": "Software value is now token value. So it only makes sense to estimate what the most popular repos had their authors drop on them in token costs. If you scan a repo where you know your real token bill, I'd love to see how close or far off it landed!.",
+    "tags": [
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2026-12-31",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51125497",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "yt-hover-summary",
+    "name": "YT Hover Summary",
+    "category": "text-writing",
+    "tagline": "Hover YouTube Thumbnails for AI Summaries (BYOK)",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://ytsummary.in",
+    "description": "YT Hover Summary is a newly discovered AI product for text writing. Hover YouTube Thumbnails for AI Summaries (BYOK).",
+    "tags": [
+      "Writing",
+      "Text Writing"
+    ],
+    "features": [
+      "Create and refine written content",
+      "Summarize and restructure text",
+      "Adapt voice for different audiences",
+      "Move from prompt to draft quickly"
+    ],
+    "discoveredAt": "2026-12-31",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51120783",
+    "reviewStatus": "auto-discovered"
   }
 ]
