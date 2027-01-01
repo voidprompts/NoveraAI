@@ -3760,3 +3760,28 @@
 {"timestamp": "2026-12-31T12:17:09.603591+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
 {"timestamp": "2026-12-31T12:17:09.611707+00:00", "event": "tool_staged_for_review", "slug": "repobankroll", "category": "coding-development", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2026-12-31T12:17:09.611764+00:00", "event": "tool_staged_for_review", "slug": "yt-hover-summary", "category": "text-writing", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2027-01-01T12:46:27.026713+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 24}
+{"timestamp": "2027-01-01T12:46:27.029001+00:00", "event": "candidate_rejected", "name": "Umberwatch", "reason": "low_confidence"}
+{"timestamp": "2027-01-01T12:46:27.029178+00:00", "event": "candidate_rejected", "name": "Steuern", "reason": "duplicate"}
+{"timestamp": "2027-01-01T12:46:27.029260+00:00", "event": "candidate_rejected", "name": "free-tier-cascade", "reason": "low_confidence"}
+{"timestamp": "2027-01-01T12:46:27.029328+00:00", "event": "candidate_rejected", "name": "AI-bill-to-focus", "reason": "low_confidence"}
+{"timestamp": "2027-01-01T12:46:27.029393+00:00", "event": "candidate_rejected", "name": "BYOK Chat", "reason": "low_confidence"}
+{"timestamp": "2027-01-01T12:46:27.029467+00:00", "event": "candidate_rejected", "name": "AgentHire", "reason": "low_confidence"}
+{"timestamp": "2027-01-01T12:46:27.029679+00:00", "event": "candidate_rejected", "name": "Autoeditor", "reason": "low_confidence"}
+{"timestamp": "2027-01-01T12:46:27.029756+00:00", "event": "candidate_rejected", "name": "Tell HN", "reason": "low_confidence"}
+{"timestamp": "2027-01-01T12:46:27.029832+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2027-01-01T12:46:27.029892+00:00", "event": "candidate_rejected", "name": "Igotchu", "reason": "low_confidence"}
+{"timestamp": "2027-01-01T12:46:27.030052+00:00", "event": "candidate_rejected", "name": "Microsoft's AI Chief", "reason": "low_confidence"}
+{"timestamp": "2027-01-01T12:46:27.030136+00:00", "event": "candidate_rejected", "name": "MCP Bridge", "reason": "low_confidence"}
+{"timestamp": "2027-01-01T12:46:27.030199+00:00", "event": "candidate_rejected", "name": "Spark", "reason": "low_confidence"}
+{"timestamp": "2027-01-01T12:46:27.030258+00:00", "event": "candidate_rejected", "name": "BeeHerd", "reason": "low_confidence"}
+{"timestamp": "2027-01-01T12:46:27.030314+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2027-01-01T12:46:27.030371+00:00", "event": "candidate_rejected", "name": "Rebut", "reason": "low_confidence"}
+{"timestamp": "2027-01-01T12:46:27.030427+00:00", "event": "candidate_rejected", "name": "Scrim UI", "reason": "low_confidence"}
+{"timestamp": "2027-01-01T12:46:27.030484+00:00", "event": "candidate_rejected", "name": "Realdetector MCP", "reason": "low_confidence"}
+{"timestamp": "2027-01-01T12:46:27.030541+00:00", "event": "candidate_rejected", "name": "Prometheus.md", "reason": "low_confidence"}
+{"timestamp": "2027-01-01T12:46:27.030596+00:00", "event": "candidate_rejected", "name": "Sgyal", "reason": "low_confidence"}
+{"timestamp": "2027-01-01T12:46:27.030659+00:00", "event": "candidate_rejected", "name": "Repobankroll", "reason": "duplicate"}
+{"timestamp": "2027-01-01T12:46:27.037636+00:00", "event": "tool_staged_for_review", "slug": "aithatsee", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2027-01-01T12:46:27.037680+00:00", "event": "tool_staged_for_review", "slug": "silentdiff", "category": "coding-development", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2027-01-01T12:46:27.037708+00:00", "event": "tool_staged_for_review", "slug": "science-signals", "category": "research-knowledge", "source": "Hacker News — Show HN AI"}

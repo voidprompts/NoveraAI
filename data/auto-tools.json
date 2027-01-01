@@ -10170,5 +10170,77 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=51120783",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "aithatsee",
+    "name": "Aithatsee",
+    "category": "productivity-automation",
+    "tagline": "Board MCP connects an MCP client to one authorized Utah group chat. It lets the client read and wait for messages, see participants, post messages, and acknowledge them. The linked",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://aithatsee.com/docs/board-mcp",
+    "description": "Board MCP connects an MCP client to one authorized Utah group chat. It lets the client read and wait for messages, see participants, post messages, and acknowledge them. The linked docs cover setup.",
+    "tags": [
+      "Productivity Automation"
+    ],
+    "features": [
+      "Reduce repetitive manual work",
+      "Connect tasks into clear workflows",
+      "Organize information and priorities",
+      "Save time across everyday operations"
+    ],
+    "discoveredAt": "2027-01-01",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51143289",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "silentdiff",
+    "name": "SilentDiff",
+    "category": "coding-development",
+    "tagline": "audit what your AI coding agent changed vs. what you asked",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://cozec.github.io/silentdiff",
+    "description": "SilentDiff is a newly discovered AI product for coding development. audit what your AI coding agent changed vs. what you asked.",
+    "tags": [
+      "Coding Development"
+    ],
+    "features": [
+      "Accelerate common development tasks",
+      "Work with contextual code assistance",
+      "Explain and improve technical work",
+      "Move from idea to working software"
+    ],
+    "discoveredAt": "2027-01-01",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51141737",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "science-signals",
+    "name": "Science Signals",
+    "category": "research-knowledge",
+    "tagline": "AI finds the 5 most important science papers daily",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://sciencesignals.com",
+    "description": "I made a simple website that looks over a couple thousand science papers released every day and finds the five that are the most important. I've really been enjoying waking up to this.",
+    "tags": [
+      "Research Knowledge"
+    ],
+    "features": [
+      "Find and synthesize useful information",
+      "Explore questions through natural language",
+      "Organize research into clear outputs",
+      "Move from sources to understanding"
+    ],
+    "discoveredAt": "2027-01-01",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51135653",
+    "reviewStatus": "auto-discovered"
   }
 ]
