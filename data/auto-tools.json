@@ -10242,5 +10242,54 @@
     "sourceName": "Hacker News — Show HN AI",
     "sourceUrl": "https://news.ycombinator.com/item?id=51135653",
     "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "snaipr",
+    "name": "Snaipr",
+    "category": "research-knowledge",
+    "tagline": "trying to bring some order to LLM research",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://snaipr.com",
+    "description": "Lately I was looking for some papers on analogical transfer across domains in LLM, and meanwhile I understood how hard it is to get an overall view for a single topic and in general, even with AI tools So during these Christmas holidays I started to build Snaipr. The idea is to collect and analyze papers, connect theme with the each other, summarize theme, report the contradictions and the open questions and track wh",
+    "tags": [
+      "Research Knowledge"
+    ],
+    "features": [
+      "Find and synthesize useful information",
+      "Explore questions through natural language",
+      "Organize research into clear outputs",
+      "Move from sources to understanding"
+    ],
+    "discoveredAt": "2027-01-02",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51157584",
+    "reviewStatus": "auto-discovered"
+  },
+  {
+    "slug": "webfetch",
+    "name": "Webfetch",
+    "category": "text-writing",
+    "tagline": "Clean web content for AI agents",
+    "pricing": "Freemium",
+    "rating": 0.0,
+    "featured": false,
+    "website": "https://webfetch.run",
+    "description": "Webfetch is a newly discovered AI product for text writing. Clean web content for AI agents.",
+    "tags": [
+      "Writing",
+      "Text Writing"
+    ],
+    "features": [
+      "Create and refine written content",
+      "Summarize and restructure text",
+      "Adapt voice for different audiences",
+      "Move from prompt to draft quickly"
+    ],
+    "discoveredAt": "2027-01-02",
+    "sourceName": "Hacker News — Show HN AI",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51150033",
+    "reviewStatus": "auto-discovered"
   }
 ]

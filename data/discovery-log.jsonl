@@ -3785,3 +3785,28 @@
 {"timestamp": "2027-01-01T12:46:27.037636+00:00", "event": "tool_staged_for_review", "slug": "aithatsee", "category": "productivity-automation", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2027-01-01T12:46:27.037680+00:00", "event": "tool_staged_for_review", "slug": "silentdiff", "category": "coding-development", "source": "Hacker News — Show HN AI"}
 {"timestamp": "2027-01-01T12:46:27.037708+00:00", "event": "tool_staged_for_review", "slug": "science-signals", "category": "research-knowledge", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2027-01-02T11:27:39.023473+00:00", "event": "source_ok", "source": "Hacker News — Show HN AI", "candidates": 24}
+{"timestamp": "2027-01-02T11:27:39.025412+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2027-01-02T11:27:39.025643+00:00", "event": "candidate_rejected", "name": "PetCall", "reason": "low_confidence"}
+{"timestamp": "2027-01-02T11:27:39.025704+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2027-01-02T11:27:39.025752+00:00", "event": "candidate_rejected", "name": "Github", "reason": "duplicate"}
+{"timestamp": "2027-01-02T11:27:39.025799+00:00", "event": "candidate_rejected", "name": "Wardori", "reason": "low_confidence"}
+{"timestamp": "2027-01-02T11:27:39.025843+00:00", "event": "candidate_rejected", "name": "Theglobalaitimes", "reason": "low_confidence"}
+{"timestamp": "2027-01-02T11:27:39.025893+00:00", "event": "candidate_rejected", "name": "Writermode", "reason": "generic_fallback_description"}
+{"timestamp": "2027-01-02T11:27:39.025939+00:00", "event": "candidate_rejected", "name": "Pivot Bench", "reason": "low_confidence"}
+{"timestamp": "2027-01-02T11:27:39.025983+00:00", "event": "candidate_rejected", "name": "SkillForum", "reason": "low_confidence"}
+{"timestamp": "2027-01-02T11:27:39.026024+00:00", "event": "candidate_rejected", "name": "Local Link", "reason": "low_confidence"}
+{"timestamp": "2027-01-02T11:27:39.026103+00:00", "event": "candidate_rejected", "name": "Breakpoint", "reason": "low_confidence"}
+{"timestamp": "2027-01-02T11:27:39.026146+00:00", "event": "candidate_rejected", "name": "Github", "reason": "low_confidence"}
+{"timestamp": "2027-01-02T11:27:39.026188+00:00", "event": "candidate_rejected", "name": "TokenCap", "reason": "low_confidence"}
+{"timestamp": "2027-01-02T11:27:39.026229+00:00", "event": "candidate_rejected", "name": "Timjansen", "reason": "low_confidence"}
+{"timestamp": "2027-01-02T11:27:39.026271+00:00", "event": "candidate_rejected", "name": "SubsurfaceBench", "reason": "low_confidence"}
+{"timestamp": "2027-01-02T11:27:39.026321+00:00", "event": "candidate_rejected", "name": "Cogore", "reason": "low_confidence"}
+{"timestamp": "2027-01-02T11:27:39.026372+00:00", "event": "candidate_rejected", "name": "Umberwatch", "reason": "low_confidence"}
+{"timestamp": "2027-01-02T11:27:39.026415+00:00", "event": "candidate_rejected", "name": "Steuern", "reason": "duplicate"}
+{"timestamp": "2027-01-02T11:27:39.026458+00:00", "event": "candidate_rejected", "name": "free-tier-cascade", "reason": "low_confidence"}
+{"timestamp": "2027-01-02T11:27:39.026500+00:00", "event": "candidate_rejected", "name": "AI-bill-to-focus", "reason": "low_confidence"}
+{"timestamp": "2027-01-02T11:27:39.026542+00:00", "event": "candidate_rejected", "name": "BYOK Chat", "reason": "low_confidence"}
+{"timestamp": "2027-01-02T11:27:39.026595+00:00", "event": "candidate_rejected", "name": "AgentHire", "reason": "low_confidence"}
+{"timestamp": "2027-01-02T11:27:39.038169+00:00", "event": "tool_staged_for_review", "slug": "snaipr", "category": "research-knowledge", "source": "Hacker News — Show HN AI"}
+{"timestamp": "2027-01-02T11:27:39.038218+00:00", "event": "tool_staged_for_review", "slug": "webfetch", "category": "text-writing", "source": "Hacker News — Show HN AI"}
